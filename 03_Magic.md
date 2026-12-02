@@ -255,7 +255,7 @@
 - A [Necromancer] is described by Az'kerash as standing between a [Summoner] and a [Golem Artificer], working between true imitation of preexisting beings and complete creation, and able to create something as original as any Golem with a less diverse selection of material. (Book 16, Ch7.14T L161)
 - In Wistram a [Golem Artificer] may create an entire Golem alone, while in Illivere Golem making is an industry run by Crafters under a Magus-Crafter. (Book 19, ChInterlude_Experiments_in_Golems L204)
 - Femithain writes the Golems' movement instructions with a fine brush, and a standard binding spell is written four or five times as large. (Book 19, ChInterlude_Experiments_in_Golems L308)
-- Golems do not have personalities and do not level, according to a character in Invrisil. (Book 18, Ch7.29B L126)
+- {belief} Golems do not have personalities and do not level, according to the half-Elf [Mage] Teura at Wistram. (Book 18, Ch7.29B L124,L126-127)
 - Stone Golems are expensive: even the cheapest repairable ones cost over a thousand gold pieces. (Book 18, Ch7.38 L506)
 
 ## Necromancy and raising the dead
