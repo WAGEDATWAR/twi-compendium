@@ -1,4 +1,5 @@
-"""Merge per-book/per-part ledgers into ledgers/aliases.tsv and ledgers/open_questions.md.
+"""Merge per-book/per-part ledgers into ledgers/aliases.tsv and ledgers/open_questions.md
+(open_questions_conflicts.md, the DEF-036 source-conflict register, is appended as a last section).
 aliases.tsv: canonical, alias, n_cites, cites (first 3, with source tag), books. Rows keyed on (canonical, alias), case-insensitive.
 Aliases listed under different canonicals for the same alias are written to alias_conflicts.tsv for review.
 Run: python tools/merge_ledgers.py"""
@@ -45,5 +46,12 @@ with open(os.path.join(LED, "open_questions.md"), "w", encoding="utf-8", newline
                 o.write(f"{raw}  [{tag}]\n"); nq += 1
             elif raw and not raw.startswith("#"):
                 o.write(f"{raw}  [{tag}]\n")
+    conf_p = os.path.join(LED, "open_questions_conflicts.md")
+    if os.path.exists(conf_p):  # DEF-036 source-conflict register (task 3.6i), kept by hand
+        o.write("\n## Source conflicts (DEF-036)\n\n")
+        for raw in open(conf_p, encoding="utf-8-sig"):
+            raw = raw.rstrip()
+            if raw.startswith("- "):
+                o.write(f"{raw}  [conflicts]\n"); nq += 1
 print(f"aliases {len(rows)} unique pairs, conflicts {len(conf)}, malformed {len(bad)}, open questions {nq}")
 for b in bad[:10]: print(" bad", b)
