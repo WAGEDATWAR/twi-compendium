@@ -1,6 +1,6 @@
 # Other Sentient Species
 > Scope: every sentient species or people except Humans/Earthers, Drakes, Gnolls, Antinium, Goblins and Raskghar (see 05_Species_Core.md). Non-sentient animals and monsters are in 07_Creatures_and_Monsters.md; named individuals belong to character files.
-> Keys: Frost Faeries, Fae, Vampires, Selphids, Dullahans, Half-Elves, Lizardfolk, Garuda, String People, Centaurs, Minotaurs and others.
+> Keys: Frost Faeries, Fae, Vampires, Selphids, Dullahans, Half-Elves, Lizardfolk, Garuda, String People, Centaurs, Minotaurs, Golems as people, Trolls and half-Trolls, Gnomes, Wyvern society and others.
 > See also: 05_Species_Core.md, 07_Creatures_and_Monsters.md
 
 ## Frost Faeries and the Fae
@@ -163,7 +163,6 @@
 - {belief} Ceria's people hold that the Elves are gone, but that magic remains in the blood of those with a drop of Elf blood. (Book 3, Ch3.07H L19,L35)
 - In the oldest tales, Elves were immune to charms and curses. (Book 3, Ch3.07H L41)
 - {belief} Ceria's great-grandmother says even Dragons bowed to Elves as masters of magic. (Book 3, Ch3.07H L35)
-- Both Gnomes and Elves have walked on the twin moons. (Book 2, Ch2.39 L153)
 - Elves are not listed in any book of nations, though hints of them can be found. (Book 1, Ch1.07R L313)
 
 ## Lizardfolk, Nagas, Lamia and Gorgons
@@ -380,6 +379,102 @@
 - Pelt says he was banished from Dwarfhome, not forbidden its smithing knowledge. (Book 17, Ch7.19 L348)
 - Dawil says the Dwarves do not all know each other. (Book 10, Ch6.16 L437)
 - Gazi's armour and sword came from the Dwarves after an order of arms and armour for the King of Destruction's army went wrong. (Book 15, Ch7.09K L427)
+
+## Golems as people
+- Femithain says Sentient-class Golems have at least the capacity for thought, like an animal or a child, while Cognizant-class beings can think and act of their own will (the four classes are in 03_Magic.md). (Book 19, ChInterlude_Experiments_in_Golems L466,L472)
+- Femithain counts Golems, undead and even summoned beings as Cognizant-class, and knows of fewer than ten in the world. (Book 19, ChInterlude_Experiments_in_Golems L472)
+- Femithain says no one in Illivere can craft even a Sentient-class Golem, and that Cognita is what Crafters aspire to create. (Book 19, ChInterlude_Experiments_in_Golems L480)
+- Femithain says Cognita still carries out a master's will but can adapt as a person can, and may be more intelligent than either him or Nsiia. (Book 19, ChInterlude_Experiments_in_Golems L480)
+- Cognita can go where she pleases, and Femithain met her once when she visited Illivere. (Book 19, ChInterlude_Experiments_in_Golems L477-480)
+- Cognita is called the last known Truestone Golem in the world. (Book 16, Ch7.14T L490)
+- Teriarch recalls that Truestone Golems numbered an army of a hundred when they were first invented, and scoffs at Zelkyr's three. (Book 17, Ch7.25 L465-466)
+- {belief} The Oracle of Elbe says Archmage Zelkyr died before he created more than three thinking Golems. (Book 19, ChInterlude_Experiments_in_Golems L994)
+- Cognita has had offers to buy or employ her, and Magnolia Reinhart's was the most recent and most compelling she remembers. (Book 16, Ch7.14T L492)
+- Cognita's memory is perfect and she reacts faster than almost anything, as several would-be assassins discovered. (Book 16, Ch7.14T L492,L496)
+- Cognita reflects that, since she never forgets, Golems are closer to the undead than people think. (Book 16, Ch7.14T L501)
+- Trey Atwood asks aloud whether Cognita is a slave, reasoning that a Golem that thinks is a person and a person who must serve a master is a slave. (Book 19, ChInterlude_Experiments_in_Golems L707,L716)
+- Cognita answers Trey that whether she is slave or servant is something he will learn if he studies Golems, and that his belief does not change what she is. (Book 19, ChInterlude_Experiments_in_Golems L719)
+- While Cognita answers Trey, a passing servant Golem turns to look at him and winks. (Book 19, ChInterlude_Experiments_in_Golems L720-721)
+- Elena tips Wistram's servant Golems, saying they might level one day and that Zelkyr's Golems, not the [Mages], rule Wistram. (Book 18, Ch7.29B L122,L129,L131)
+- Every Golem in Wistram freezes for about a minute and then resumes work, and afterwards a marionette Golem stares at Aaron Vanwell. (Book 16, Ch7.14T L523-530,L536)
+- {belief} Aaron and Elena, who fear a robot uprising, think Wistram is full of people who have never heard of one. (Book 16, Ch7.14T L533-537)
+- Illivere's children's story of the Golems says an old empire made Golems of every kind, including thinking Golems and Golems that led and made other Golems, until Sentient-class Golems were common. (Book 19, ChInterlude_Experiments_in_Golems L955-968)
+- In the story, the First Free Golem asks its maker "Why are you so petty, master? Why weren't you grander?" and then the Golems rebel. (Book 19, ChInterlude_Experiments_in_Golems L972-974)
+- The story says that after the Golems' age of slaughter the Golem Cities were broken, their books burned and every Golem found shattered. (Book 19, ChInterlude_Experiments_in_Golems L974-978)
+- The story ends with the rule that Golems are meant to serve and must never rule. (Book 19, ChInterlude_Experiments_in_Golems L979-984)
+- The Oracle of Elbe is a broken Golem head of Sela-ceramic on a plinth in Elbe, which names itself a Cognizant-Overseer type Golem. (Book 19, ChInterlude_Experiments_in_Golems L939-942,L1008)
+- {belief} The Oracle says it was dug up and told the Crafters their own stories, and that instead of breaking it they put it in its room and consult it each generation. (Book 19, ChInterlude_Experiments_in_Golems L994)
+- {belief} The Oracle says it remembers the First Free Golem's question, and that the Golem asked it out of fear that beings made by petty creators were doomed to be flawed. (Book 19, ChInterlude_Experiments_in_Golems L1019-1024)
+- {belief} The Oracle says Archmage Zelkyr came to Elbe, read the story and called the Crafters fools. (Book 19, ChInterlude_Experiments_in_Golems L990-992)
+- The Oracle refuses to tell Crafters how to make Sentient-class Golems, superior alloys or Water Golems, and says that when it does answer it lies or tells truths they do not need. (Book 19, ChInterlude_Experiments_in_Golems L1004,L1036)
+- Femithain says the Oracle is only a limited Cognizant-class Golem that has started several blood feuds, about eighteen deaths and several riots, and that he once beat it at chess. (Book 19, ChInterlude_Experiments_in_Golems L1046,L1049,L1052)
+- The Oracle told Femithain it is neither male nor female, only made in the image of one. (Book 19, ChInterlude_Experiments_in_Golems L1067)
+- First Crafter Inerta of Elbe is part-Golem: after injuring an arm ten years earlier she replaced both arms with blue-silver Golem arms of magical steel, and plans to replace her legs. (Book 19, ChInterlude_Experiments_in_Golems L1072-1074)
+- {belief} Yvlon Byres tells her mother that her new arms make her feel part-Golem and that her strength was given rather than earned. (Book 19, Ch7.45 L702)
+- Hedault explains the Golem paradox: one Golem can make another, but each needs mana drawn by its Golem Heart, so more Golems need more mana, which needs more Golems. (Book 19, Ch7.51 L957-959)
+
+## Trolls
+- {belief} Laken understands that everyone considers Trolls monsters, that they have no civilization like Drakes or Gnolls, and that they are about as smart as a Goblin. (Book 3, Ch3.01E L287)
+- {belief} Durene says not all Trolls eat people. (Book 3, Ch3.01E L288)
+- Trolls are said to be extremely strong and tough but unable to gain classes or level. (Book 7, Ch5.09E L37)
+- {belief} Charlay says Trolls serve in Baleros as mercenaries in monstrous regiments, that they do not level, and that their tribes sometimes ally with or enlist in mercenary companies, though Centaurs usually war with them. (Book 12, Ch6.40E L640,L649)
+- {belief} Charlay says the Trolls she saw in Baleros do not care when insulted; they hit back and go on doing Troll things. (Book 12, Ch6.41E L1042)
+- Ser Lorell of the Knights of the Spring says Trolls are squatter and thicker-skinned than Ogres, tougher and sometimes magical, and less intelligent than Ogres. (Book 14, ChInterlude_Talia L257,L260)
+- Ser Lorell says even Goblins and Trolls can communicate. (Book 14, ChInterlude_Talia L260)
+- Lady Pryde has heard of Trolls being trainable, and Wuvren claims to have charmed one; Pryde later tells Wuvren she should have brought "that Troll of yours". (Book 14, ChInterlude_Talia L400; Book 16, Ch7.18M L964)
+- In an old Goblin memory Rags relives, a colony of Trolls lived in the Keeper of the Valley's hidden valley beside Goblins, Ogres and a Cyclops. (Book 19, Ch7.43G L455-456)
+- In that memory the Trolls were doughty fighters who could heal and endure what Ogres and Great Goblins could not, and preferred marshy areas. (Book 19, Ch7.43G L455)
+- In that memory the Trolls answered the Keeper of the Valley's call to fight when a Human army came for him. (Book 19, Ch7.43G L459-461)
+- Troll-hunting is adventurer work: Tekshia the Spearmaster quit adventuring partly over too many days hunting Trolls in bogs, and a possible Troll sighting is an open guild assignment. (Book 11, Ch6.17S L363; Book 11, Ch6.18H L503)
+- A Runner crossing the marshlands fears meeting a Swamp Troll. (Book 10, Ch6.00 L244)
+- Ylawes Byres is asked whether he is the man who liberated the town of Ryhm from Trolls two years earlier. (Book 10, Ch6.16 L641)
+- Perorn Sadiluc took down a small army of Trolls and other giant humanoids in the Mountainkin Incursions eight years earlier. (Book 11, Ch6.21D L129)
+- In the Blighted Kingdom, Tom faces a Troll among the Demon raiders and finds that it bleeds red. (Book 2, Ch1.00C L383; Book 2, Ch1.01C L66; Book 6, Ch1.03C L482)
+
+### Half-Trolls
+- Durene's father was a wandering Troll; her mother was found pregnant and alone with Troll tracks nearby. (Book 3, Ch3.01E L286,L294)
+- An adventurer killed the Troll and wanted to kill the infant Durene too, but her mother would not let him. (Book 3, Ch3.01E L296)
+- {belief} Durene believes adventurers would kill a half-Troll on sight and a town or city would put a bounty on her head. (Book 3, Ch3.01E L316)
+- {belief} A Riverfarm villager calls Durene part monster because she is half-Troll. (Book 3, Ch3.11E L255)
+- Durene is easily six foot six or taller, with slightly cracked grey skin. (Book 3, Ch3.11E L6; Book 8, Ch5.21E L19)
+- Unlike a Troll, Durene can level, and she is a [Paladin]. (Book 7, Ch5.09E L25,L37)
+- {belief} Laken thinks Durene has the benefits of both her Human and her Troll heritage. (Book 7, Ch5.09E L38)
+- Pyrite, who once fought a Troll, judges Durene stronger than a full Troll and guesses a strength Skill is the reason. (Book 8, Ch5.32G L249-250)
+- Durene thought Trolls attacked everything on sight and did not know they could live in peace with people. (Book 12, Ch6.40E L654)
+
+## Gnomes
+- Teriarch tells Ryoka he is no Elf or Gnome, to be constantly intrigued by new discoveries and knowledge. (Book 2, Ch2.39 L148)
+- Teriarch says both Gnomes and Elves have walked on the twin moons. (Book 2, Ch2.39 L153)
+- Teriarch says he has seen magical information devices like Ryoka's phone, made by the Gnomes and always too small for him. (Book 2, Ch2.39 L305)
+- Teriarch starts to say how much the Gnomes' devices could hold, then breaks off. (Book 2, Ch2.39 L351)
+- Teriarch calls a debate over a question with no real answer, such as whether to slay a warlord before he rises, a "Gnomish argument". (Book 17, Ch7.25 L679,L688)
+- Teriarch says Elves and Gnomes were the only creatures idiotic enough to go into space. (Book 17, Ch7.27 L787)
+
+## Wyvern society
+- A group of Wyverns is called a clutch or a weyr. (Book 15, Ch7.00 L22)
+- Wyverns are built more like birds than Dragons, with large hindquarters, grasping talons and huge wingspans, and rarer breeds breathe magical fire, frost, lightning or other elements. (Book 15, Ch7.00 L22)
+- A weyr is led by its largest Wyvern, a pearl-white-and-blue leader the text calls the Wyvern Lord, who keeps the weyr in line by shrieking. (Book 15, Ch7.00 L33,L38; Book 15, Ch7.02 L632)
+- {belief} Teriarch tells the Wyvern Lord he bested the weyr's matriarch two hundred years earlier. (Book 15, Ch7.00 L35)
+- {belief} Teriarch complains that Wyverns reproduce almost as fast as Humans and cannot remember what happened a decade ago. (Book 15, Ch7.00 L40,L69)
+- Dragons and Wyverns understand each other in a way. (Book 15, Ch7.00 L62)
+- Beaten by Teriarch, the Wyvern Lord screams a note of defeat and the weyr flees after him. (Book 15, Ch7.00 L58-59)
+- In the way of such monsters, a weyr that loses a challenge for territory has to leave it. (Book 15, Ch7.01 L5)
+- The Frost Wyverns' home in the High Passes is cold, with many high places to nest and hunt from, but competition for food is fierce and a Wyvern that flies too high dies. (Book 15, Ch7.02 L587-588)
+- The weyr's growing numbers brought more clashes with other species, so the Wyvern Lord led the whole flight out to expand and challenged the Dragon for his hunting grounds. (Book 15, Ch7.02 L589-590)
+- The Wyvern Lord does not think in words as a Human does, but he knows his position is threatened. (Book 15, Ch7.02 L591)
+- Wyverns sense magic without thinking of it as magic. (Book 15, Ch7.02 L593)
+- {belief} The Wyvern Lord means to challenge the Dragon again with a weyr twice as large once he is bigger and older. (Book 15, Ch7.02 L593)
+- The weyr's plan with easy prey is to gorge, sleep, and find a new home the next day, and its younger Wyverns shriek with hunger. (Book 15, Ch7.02 L597,L628)
+- Back in the High Passes after Pallass, the Wyvern Lord killed six challengers from his own weyr, which quelled the dissent. (Book 16, Ch7.12G L335-336)
+- Like Dragons, the Wyvern Lord tolerates little challenge to his rule, and the sight of an artificial construction enrages him. (Book 16, Ch7.12G L337-338)
+- General Edellein Blackwing says Wyverns can be ridden if someone has the right classes to tame them. (Book 15, Ch7.02 L621,L625)
+- Gazi says Wyverns are native to Izril and can be ridden, and names Fissival when asked whether Drakes have [Wyvern Riders]. (Book 15, Ch7.03 L25,L29-33)
+- Goblinhome's Redfang [Beast Tamers] use [Establish Bond] on fourteen captured Wyverns, and only two take meat from them. (Book 16, Ch7.12G L484,L492-496)
+- Redscar says Wyverns can never be fully tamed, only taught, and that it works best with small ones. (Book 16, Ch7.12G L499-500)
+- Rags lets the Redfangs keep six of the captured Wyverns, not counting the young ones. (Book 16, Ch7.12G L508-511)
+- Later, the Goblinhome Wyverns curl up around the Goblin camp on Rags's journey to the Ogres. (Book 19, Ch7.43G L436)
+- Teriarch's bounty on the weyr pays 2,000 gold per Wyvern head and 80,000 for the Greater Wyvern, nothing for the young, which are to be left alone. (Book 16, Ch7.12G L935-937)
+- Elirr trains a young Frost Wyvern named Jekle, who learns faster for being young and might be trained enough for a caring owner in two or three years. (Book 19, Ch7.51 L404,L422)
 
 ## Vanished and rare peoples
 - Elves, Harpies, a djinn-like people and undead kingdoms are all gone, and Dragons are mostly dead. (Book 4, Ch3.35 L108-110)
