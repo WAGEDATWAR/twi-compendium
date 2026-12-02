@@ -1,6 +1,6 @@
 # Redfang Warriors
-> Type: org | Also called: Redfang band; Redfang Goblins | First appears: Book 3, Ch3.17T
-> See also: Redfang Tribe, Redfang Hobs, Garen Redfang, Rags, Erin Solstice
+> Type: org | Also called: Redfang band; Redfang Goblins; Redfangs; Redfang Hobs; Redfang Hobgoblins | First appears: Book 3, Ch3.17T
+> See also: Redfang Tribe, Garen Redfang, Rags, Numbtongue, Headscratcher, Badarrow, Shorthilt, Rabbiteater, Erin Solstice, Cave Goblins, Raskghar
 ## Overview
 - The Redfang band that Garen Redfang sends after Erin is thirteen elite Goblin warriors, each over Level 10 in a combat class and led by a Hobgoblin. (Book 3, Ch3.17T L115-117)
 - The Hobgoblin leader is called Grunter. (Book 3, Ch3.17T L143)
@@ -28,6 +28,7 @@
 - {state} Their dead companions are Grunter, Rocksoup, Leftstep, Bitefly, Orangepoo, Patchhelm and Justrust. (Book 6, Ch4.33 L223)
 - {belief} The warriors think Garen Redfang is wrong and an idiot, and that Rags is their rightful Chieftain. (Book 6, Ch4.33 L229)
 - Redfang warriors do not weep for the fallen because Garen Redfang does not believe in it. (Book 6, Ch4.34 L114)
+- {event} Six Redfang Hobs, with no arrows left and no tribe, charge the twenty Eater Goats that remain, laughing. (Book 6, Ch4.33 L404-415)
 ## Book 7: at the inn
 - The Redfang Warriors live in the inn's basement, and Headscratcher and Shorthilt take trays down to them, staying out of sight of guests. (Book 7, Ch5.00 L47-48)
 - Erin says the Goblins are innocent, harm no one and saved her from Eater Goats. (Book 7, Ch5.03 L21-24)
@@ -49,6 +50,7 @@
 - None of them has passed Level 20, and Garen created warriors who train hard and rely on their skill as much as Skills. (Book 7, Ch5.15 L109)
 - {event} After the trap breaks, Numbtongue stores the cloth, necklace and bell in separate hemp bags. (Book 7, Ch5.15 L252)
 - {belief} The Goblins fear the head-collecting creature they met may still be alive. (Book 7, Ch5.15 L253-258)
+- {event} Two Pallass Watch Drakes charge through the door into the inn, and the portal goes dead behind them; the five Redfang Warriors surround them and the Drake [Captain] surrenders. (Book 7, Ch5.01 L231-235)
 ## Book 8: adventurers
 - {state} Selys proposes making the Redfang Goblins adventurers, Erin's idea, and all five nod eagerly; they become a Bronze-rank team. (Book 8, Ch5.27 L176-182,L204-206)
 - The team Selys addresses includes Numbtongue, Headscratcher and Rabbiteater. (Book 8, Ch5.27 L34,L199,L224)
@@ -56,6 +58,22 @@
 - Goblins do not betray their tribe, but the Raskghar rule the Cave Goblins, so theirs is the one tribe a Goblin would betray. (Book 8, Ch5.36 L386)
 - {event} On the same day as the adventurers' assault, the Redfang Warriors descend into the dungeon. (Book 8, Ch5.40 L668)
 - Shorthilt alone still has an iron sword, because he is possessive of good blades. (Book 8, Ch5.41 L106,L112)
+- {event} Numbtongue tells Erin the Redfangs can find the Cave Goblins' camp again before tonight with help from many Cave Goblins who know many spots. (Book 8, Ch5.43 L245-250)
+## Book 8: the Raskghar raid
+- {event} The Hobs ambush a four-Raskghar patrol that is moving behind Cave Goblin scouts, kill them, and persuade the freed Cave Goblins that the Hobs are Goblins too. (Book 8, Ch5.41 L324-327)
+- The Hobs then find a Raskghar camp of two dozen Raskghar with at least fifty Goblin slaves, whom the Raskghar torment and eat. (Book 8, Ch5.41 L330-333)
+- {event} Badarrow ties the cursed bell to an arrow, and its clang drops the Cave Goblins in pain and cripples the Raskghar before the Hobs charge shouting "Redfang!" against twenty-six of them. (Book 8, Ch5.41 L346-350)
+- The Raskghar all fall to the Hobs, with Badarrow picking off enemies with arrows from behind. (Book 8, Ch5.41 L350,L372-373)
+- Five Redfang Hobs form a strike team with the mission to track down the Raskghar, get Mrsha and Ceria, and escape the dungeon. (Book 8, Ch5.41 L197)
+- The Hobs take Badarrow's cursed bell of pain but leave the cursed necklace for fear of what it might do. (Book 8, Ch5.41 L198)
+- The Hobs once belonged to the Redfang Tribe in the High Passes, which fought dangerous monsters at the base of the mountain range. (Book 8, Ch5.41 L194-195)
 ## Book 9
 - {event} Ilvriss tells Erin the Redfang Goblins saved thirty-three Gnolls before the final raid, worth two thousand gold each, but their paperwork will appear to date from several days after the Raskghar were defeated, voiding the claim. (Book 9, Ch5.49 L215-222)
 - Offered Erin's share of money, the Hobs care little for it until she says she can buy weapons, armour or food, and Shorthilt lists an armoury's worth of items. (Book 9, Ch5.49 L533-551)
+- The Redfang Hobs have limited medical knowledge, mostly stitching bad cuts and keeping wounds clean, but far ahead of Cave Goblin medicine. (Book 9, Ch5.46 L294-296)
+- Hundreds of Cave Goblins are crammed into the cave. (Book 9, Ch5.46 L324)
+- The Hobs lead five mini-tribes of Cave Goblins and none has the [Chieftain] class; they all still consider themselves part of Garen's tribe. (Book 9, Ch5.53 L10-14)
+- {state} Olesm confiscates Erin's door under military law, and a Gnoll of the Watch puts manacles on Numbtongue, arresting the five Redfang Goblins. (Book 9, Ch5.53 L578-580)
+- An old Hob who is offered garlic bread hopes that the Chieftain needs old Hobs, and Headscratcher answers that the group has no Chieftain. (Book 9, Ch5.53 L273-275)
+- The Redfangs wonder whether Erin might be the Chieftain. (Book 9, Ch5.53 L276)
+- {state} Zevara agrees to let the other Redfang Hobs out of Liscor's prison as a sign of goodwill, and they climb down from the wall to meet the Cave Goblins. (Book 9, Ch5.57 L580-583,L593-595)

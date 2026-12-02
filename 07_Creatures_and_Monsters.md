@@ -1,7 +1,6 @@
 # Creatures and Monsters
 > Scope: non-sentient animals, beasts, monsters and magical creatures (including undead types as monsters); sentient peoples are in 05/06.
 > See also: 02_Levels_Classes_Skills.md (levels of monsters), 04_Cosmology_Gods_Names_Dungeons.md (dungeon spawning), 05_Species_Core.md, 06_Species_Other.md
-
 ## Shield Spiders
 - A Shield Spider is a huge spider whose silver-and-black plated carapace covers its legs and body like armour. (Book 1, Ch1.29 L158-160)
 - A large Shield Spider stands nearly half as tall as a grown woman. (Book 1, Ch1.29 L176)
@@ -50,6 +49,19 @@
 - A Rock Crab avoids large Shield Spider nests and hides in spring from predators that snack on it. (Book 3, Ch3.22L L186)
 - Klbkch advises Pawn that Rock Crabs should be engaged with caution if it becomes necessary. (Book 3, Ch3.23L L122)
 - Rock Crabs are still seen on the Floodplains of Liscor in Book 7. (Book 7, Ch5.07 L338)
+- Rock-crabs are giant land crustaceans that hide under a rock-like shell, shuffle at prey, and make loud clicking sounds; the name Hollowstone Deceiver is what local people call them. (Book 1, Ch1.02 L149,L153-154; Book 1, Ch1.23 L106-107)
+- Rock-crabs have two enormous claws and a pair of dark antennae that may be their eyes, and are longer and more elongated at the back than a round crab. (Book 1, Ch1.02 L149; Book 15, ChStory_1_Mrsha_and_Relc L36)
+### Rock-crab: Encounters
+- Erin threw a seed core at a rock-crab's antennae, and it panicked, scraped at its antennae and made a loud cricket-like noise while Erin retreated. (Book 1, Ch1.02 L150-155)
+- A rock crab at her inn swiped at Erin and tried to grab her head, and she smashed it with a chair; Goblins hunted and ate one, ripping the shell apart for its entrails. (Book 1, Ch1.18 L35-36; Book 1, Ch1.23 L26-41)
+- Selys warned that a Hollowstone Deceiver sneaks up on adventurers outside, is silent in the rain, and hunts aggressively in spring. (Book 7, Ch5.03 L352)
+- {event} A baby Rock Crab uncovered by Relc outside Liscor was twice Mrsha's size when newly born and had no rock shell yet; the rainy season let Rock Crabs spawn a brood. (Book 15, ChStory_1_Mrsha_and_Relc L36-38)
+### Rock-crab: The Earthers' hunt
+- {event} Six rocks stood up and stalked seven Earthers in the Floodplains, while Gnoll [Hunters] normally avoid the telltale rocks; the Earthers did not know they were Rock Crabs. (Book 17, Ch7.23LM L933-934,L944,L952-954)
+- Erin drove the crabs back with seed cores, but they turned on her when she ran out of cores, and her aura failed to keep a crab away. (Book 17, Ch7.23LM L973-979,L985-989)
+- Bird shot a [Ricochet Arrow] from the tower through a crab's exposed antennae, and Halrac's glowing arrow detonated under another crab's shell, killing it. (Book 17, Ch7.23LM L991-994,L1004)
+- Ceria raised ice walls, a [Shatterbolt] broke a shell, Ksmvr fired crossbow bolts, and Grimalkin punched a third crab; Typhenous's orb finished it. (Book 17, Ch7.23LM L1006-1010)
+- The three remaining Rock Crabs fled from the inn's defenders. (Book 17, Ch7.23LM L1011)
 
 ## Corusdeer
 - A Corusdeer is an oversized reindeer with orange-brown antlers and sooty marks on its fur. (Book 2, Ch2.01T L66)
@@ -191,16 +203,22 @@
 - The Redfang Tribe at the base of the High Passes often clashed with Eater Goats, Gargoyles and feral Carn Wolves, monsters as dangerous as the Raskghar. (Book 8, Ch5.41 L195)
 
 ## Gargoyles
-- Gargoyles are described as the most prevalent type of monster in the High Passes. (Book 1, Ch1.08R L148-150)
 - A Gargoyle looks like a boulder until it unfolds stone wings, and it has a hulking body like a bird crossed with an ogre. (Book 1, Ch1.08R L155; Book 1, Ch1.08R L163)
 - A Gargoyle's skin looks like stone but slides around like flesh, and it has a curved beak-mouth. (Book 1, Ch1.08R L159; Book 1, Ch1.08R L163)
-- Gargoyles fire stone fragments from their mouths like a shotgun. (Book 1, Ch1.08R L163-165)
 - A Gargoyle pulls a goat apart and crunches the pieces, and its spat stone fragments eviscerate a wolf. (Book 1, Ch1.08R L155-159; Book 1, Ch1.08R L164)
-- Gargoyles have a sense of smell. (Book 2, Ch2.12 L221-222)
 - Gargoyles hide in plain sight in the High Passes, camouflaged as rock. (Book 7, Ch5.15 L106)
 - Gargoyles are harder for Redfang Goblins to fight than Eater Goats. (Book 6, Ch4.33 L241)
-- Redfang Goblins tie an Eater Goat to a pole to lure Gargoyles. (Book 8, Ch5.36 L248)
 - Ceria Springwalker notes that no Gargoyle is carved to look like a beautiful woman, so a stone woman must be a Golem. (Book 2, ChS03_Wistram_Days_Pt._1 L292)
+- Gargoyles are stone monsters that hide among rocks in the High Passes and were named as the most prevalent type of monster there. (Book 1, Ch1.08R L148-150,L155)
+- Gargoyles unfurl massive stone wings; they cannot really fly, being heavy, but they can angle a leap from a cliff to land like bombs. (Book 1, Ch1.08R L155,L180)
+- Gargoyles spit stone fragments that cut like shotgun fire, and their roar makes rocks tumble down. (Book 1, Ch1.08R L163-165)
+### Gargoyle: Behaviour and encounters
+- Ryoka ran into a nest of gargoyles in the High Passes while wolves and goats chased her, and the gargoyles tore the goats apart and ate them. (Book 1, Ch1.08R L155-159)
+- Gargoyles have a sense of smell: they retreated from Ryoka after she covered herself in a terrible stench. (Book 2, Ch2.12 L221-222)
+- The Redfang Goblins lure Gargoyles by tying an Eater Goat to a pole, and they fight Gargoyles in the passes. (Book 8, Ch5.36 L248; Book 9, Ch5.58 L65)
+- The Redfangs plan to push Gargoyles out of territory in the High Passes as part of their expansion. (Book 9, Ch5.57 L137)
+- A man named Ambriel said Gargoyles followed Eater Goats and troubled his sister's village near Orefell, eating half a flock, and Ylawes said the Adventurer's Guild had a bounty on them. (Book 10, Ch6.16 L644-651)
+- Six Gargoyles attacked Falene, Dawil and Ylawes; they were huge, as tall as small trees, with sensitive eyes and orange-red blood. (Book 10, Ch6.16 L781-785)
 
 ## Undead
 - {belief} A Crypt Lord threat can wipe out a Silver-rank team, with an estimated level around 22 and possibly 26 with special abilities. (Book 1, Ch1.01H L132)
@@ -290,6 +308,16 @@
 - {belief} A reader of the tale judges its Mothbear nearly half again as large as the average of its species, about fourteen feet tall, though the real Mothbear was much smaller than the illustration. (Book 19, Ch7.45 L462; Book 19, Ch7.45 L483)
 - Ylawes Byres slew a pair of Mothbears when he was a Silver-rank adventurer. (Book 18, Ch7.37 L957)
 
+## Mossbears
+- {event} On Day 59 the bear that the Celestial Trackers found wakes up and charges into Laken's village at incredible speed, and the adventurers recognise it as a Mossbear. (Book 5, Ch4.20E L330-337)
+- Arrows bounce off the Mossbear's fur, and Wiskeria's fire spell and thrown stone shards fail to stop it because of the thick, wet fur. (Book 5, Ch4.20E L338,L342-343)
+- The Mossbear is easily three times as large as the biggest warrior in the village. (Book 5, Ch4.20E L340)
+### Mossbear: Missing fur
+- A patch of the Mossbear's fur near the nape of its neck is missing, and Durene and Laken judge from the lack of blood and the neatness of the cut that it was no accident. (Book 5, Ch4.21E L404-412)
+- Later, Wiskeria's emergency spell calls the Mossbear from its cave, which is the reason she had wanted its fur. (Book 5, Ch4.23E L347-348)
+- {event} The Mossbear charges the Goblins from behind, smashes one flat and bites another. (Book 5, Ch4.23E L302)
+- The Mossbear leaves after eating some of the dead Goblins, possibly wounded but not deeply. (Book 5, Ch4.23E L347)
+
 ## Wild Boars and Wolves
 - A herd of wild boars is led by an alpha through the snow and forages for food in winter. (Book 2, Ch2.01T L167-168)
 - Boars are weak individually, but together their tusks and explosive power can gore all but the deadliest enemies. (Book 2, Ch2.01T L168)
@@ -328,6 +356,18 @@
 - The fungus nest is sealed off, and Calruz says that if it had a chance to spread it would be deadly, since half the spores shown to him are toxic and some explode. (Book 8, Ch5.42 L235)
 - Natural springs inside the dungeon provide water for its many monsters. (Book 8, Ch5.42 L247)
 - Reports on the dungeon mention infested monsters possibly derived from ancient Drakes and at least one more boss-class guardian monster. (Book 9, Ch5.49 L80)
+
+## Manticores
+- Manticores are monsters grouped with Goblins, Trolls and Dragons as mindless, vicious killers, in a description of how monsters differ from Demons. (Book 2, Ch1.00C L88)
+- Manticores are part lion, part scorpion and part bat, can fly despite being five times as large as lions or larger, and have a stinger with lethal venom. (Book 15, Ch7.08K L714)
+- Manticores are named as the typical monster of Chandrar, as Wyverns are for Izril and Griffins for Terandria. (Book 15, Ch7.08K L710)
+- Teres judged Manticores to be above her level, and she was kept out of the fight with them. (Book 15, Ch7.08K L782)
+### Manticore: The Belchan hunt
+- A pack of Manticores had been troubling Belchan and Jecrass for months, and a Gold-rank team slaying a Manticore was the kind of thing Terandrians discussed. (Book 15, Ch7.08K L730; Book 12, Ch6.42E L427)
+- Flos Reimarch, the King of Destruction, fought a hundred or more Manticores with his army's elites, who blasted them from the sky with magic and held the line. (Book 15, Ch7.08K L712,L715-716)
+- Flos stopped a Manticore's charge on his shield, shoved it back and killed it with a blow to the head. (Book 15, Ch7.08K L718-722)
+- Zamea, a half-Giant thirty feet tall, punched one Manticore in the battle and the rest fled her. (Book 15, Ch7.08K L789)
+- Lyfelt said Flos might take the Manticores' hides and parts and leave the meat to feed his army, and Flos spoke of a feast of Manticores for the Nomads. (Book 15, Ch7.08K L737,L840)
 
 ## Griffins
 - Griffons are a breed of hunting dog, and Griffon Hunt is named after the dog, not the beast Griffin, though Halrac and Ulrien used to hunt Griffins. (Book 4, Ch3.32 L395-399)

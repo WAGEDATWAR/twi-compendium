@@ -2,7 +2,6 @@
 > Scope: every sentient species or people except Humans/Earthers, Drakes, Gnolls, Antinium, Goblins and Raskghar (see 05_Species_Core.md). Non-sentient animals and monsters are in 07_Creatures_and_Monsters.md; named individuals belong to character files.
 > Keys: Frost Faeries, Fae, Vampires, Selphids, Dullahans, Half-Elves, Lizardfolk, Garuda, String People, Centaurs, Minotaurs, Golems as people, Trolls and half-Trolls, Gnomes, Wyvern society and others.
 > See also: 05_Species_Core.md, 07_Creatures_and_Monsters.md
-
 ## Frost Faeries and the Fae
 - Frost Faeries bring the winter, flying over the land and freezing it as they go. (Book 2, Ch2.09 L9,L12)
 - Ryoka thinks that in this world winter is a product of creatures rather than weather, and that the faeries seem slow and inefficient at it. (Book 2, Ch2.14 L38)
@@ -114,13 +113,9 @@
 - Fetohep says the Quarass of Germina once drank poison and died fighting the vampires, then, reborn, staked every vampire left in their lair and burned the rest in molten stone from the toes up. (Book 19, Ch7.46K L62,L64)
 
 ## Selphids
-- Selphids are creatures that live inside dead bodies, and call themselves parasites and thieves of bodies. (Book 2, Ch2.22 L422,L426)
 - Selphids are also called the body snatchers of Baleros, which is a pejorative phrase. (Book 10, Ch6.06D L33)
-- A Selphid inside a body shows as writhing dark green and yellow tendrils, which Erin first sees in Jelaqua's chest. (Book 2, Ch2.22 L435-436)
-- A Selphid takes on the attributes of its host, and can change bodies when one is damaged because healing potions do not work on dead flesh. (Book 2, Ch2.22 L438)
 - Selphid blood is a viscous orange liquid, and a Selphid can be cauterised after being injured. (Book 3, Ch1.01D L155,L160-165)
 - A Selphid can die if it cannot get into another body after its host is destroyed. (Book 3, Ch1.01D L131)
-- {belief} Some soldiers say Selphids are not people. (Book 3, Ch1.01D L133)
 - Selphid hosts look deathly pale (Jelaqua's insides are bloodless and nearly white), and a Selphid that is not speaking breathes very rarely and blinks much less than normal people. (Book 3, Ch1.01D L253; Book 4, ChWistram_Days_Pt.5 L15; Book 2, Ch2.22 L435)
 - Selphids pay the families of the dead for the bodies they use and hop from body to body as the old ones decay, like hermit crabs. (Book 10, Ch6.06D L33,L36)
 - Selphids never inhabit living creatures; doing so is punishable by death by every species in the world, especially Selphids themselves. (Book 10, Ch6.06D L36)
@@ -133,6 +128,21 @@
 - Selphids can pilot a body's muscles to exercise them, which Geneva thinks surpasses modern medical technology. (Book 10, Ch6.06D L436,L440)
 - Okasha says a Selphid in a living body could heal it and Rampage without issue, making Selphids too powerful, and that this would lead to a new Selphid Empire. (Book 10, Ch6.06D L445-447)
 - A Selphid in a living host has full control when the host sleeps or is in dire need. (Book 5, Ch1.04D L143)
+- Jelaqua says Selphids are a species that find dead bodies and inhabit them, a kind of parasite or body thief, which is the only way they can live. (Book 2, Ch2.22 L422,L426)
+- Ceria explains to Erin that Selphids could rudely be called parasites. (Book 2, Ch2.22 L421)
+- Jelaqua is a Selphid inhabiting a nearly albino dead body, and she shows Erin the writhing dark green and yellow creatures with thin tendrils inside her chest. (Book 2, Ch2.22 L433-436)
+- Jelaqua says Selphids do not inhabit living people as a rule, take on the attributes of their host, and can change bodies if one gets damaged. (Book 2, Ch2.22 L438)
+- Jelaqua says healing potions do not work on dead flesh. (Book 2, Ch2.22 L438)
+### Selphid: Anatomy
+- Geneva Scale finds a Selphid stretched through a dead man's nervous system, a green wriggling mass of tendrils wrapped around his organs. (Book 3, Ch1.01D L152-153)
+- The Selphid is semi-fluid, so stitches would be as useless as trying to block water with a net, and it bleeds a viscous orange liquid. (Book 3, Ch1.01D L155-157)
+- Geneva cauterizes the Selphid with hot metal, which makes it shriek, and the bleeding stops. (Book 3, Ch1.01D L164)
+### Selphid: In armies
+- {belief} A soldier tells Geneva that Selphids are body-snatchers and parasites that live in corpses and move them about, and that "Selphids aren't people". (Book 3, Ch1.01D L127,L133)
+- After Geneva puts the Selphid into a dead woman's body, the woman's skin turns totally white and the right half of her body sags as if from a stroke. (Book 3, Ch1.01D L229-230)
+- The Selphid names herself Okasha, a Level 23 [Rogue] of the Burning March 6th Division, and says it takes Selphids time to assume control of a new form. (Book 3, Ch1.01D L234,L239)
+- {event} Jelaqua slithers out of Moore's open wound into a Raskghar's body, begging the others to say they saw nothing, and Bevussa promises that no one will tell. (Book 9, Ch5.58 L742-752)
+- Pisces understands that invading a living host, willing or not, is the height of Selphid sin. (Book 9, Ch5.58 L753)
 
 ## Dullahans
 - Dullahans have a loose connection between head and body and can take their head off. (Book 2, ChInterlude_B02_1 L179)
@@ -182,6 +192,14 @@
 - A Quexal has feathers, scales and wings, gives up hands, is the fastest of the Lizardfolk evolutions, and is rarer than Lamia or Gorgons. (Book 11, Ch6.20D L697-701)
 - Nagas once had a settlement on Izril, and there were bitter wars between Drakes and Lizardfolk. (Book 17, Ch7.25 L788)
 - A speaker tells his lord that Lizardfolk are cunning fighters, and their Naga, Gorgon and Medusa forms are powerful and an asset along coasts. (Book 15, Ch7.10K L540)
+- Gorgons are one of the main evolutions of Lizardfolk, alongside Nagas, Lamias and Medusae; general Lizardfolk-evolution facts are held in the species file. (Book 8, ChInterlude_Blackmage L365; Book 14, ChInterlude_Foliana L402)
+- A Medusa says Medusae are not as strong and tough as Gorgons or even Nagas. (Book 17, Ch7.22D L61)
+### Gorgon: In Rhir's war
+- Commander Uxel is a Gorgon who commands a mixed army of Nagas, Gorgons, Lamias and Lizardfolk at the Walls of Rhir. (Book 18, Ch7.34C L1209; Book 18, Ch7.35C L262,L392)
+- Gorgons and Nagas act as the heavy punch of the Lizardfolk forces, while Lamias and other spellcasters batter the enemy with magic. (Book 18, Ch7.35C L354)
+- Gorgons are individually strong and tough, more than Gnolls or the average Drake. (Book 18, Ch7.35C L356)
+- Uxel has venom fangs, enhanced scales, great height and brawn, and infrared vision with which he sees the heat of a nervous horse. (Book 18, Ch7.35C L363,L580)
+- Gorgons and Medusae share sight-attacks, though a Gorgon's only makes the enemy's muscles lock for a second or two, which Uxel used to break Drake formations. (Book 18, Ch7.35C L581)
 
 ## Minotaurs
 - Minotaurs have a bull's head with horns on a heavily muscled humanoid body, and hooves instead of feet. (Book 10, Ch6.07D L343)
@@ -282,6 +300,14 @@
 - {belief} The Blighted King regards the Demons as an obsession and a curse. (Book 18, Ch7.34C L78)
 - Demons are described by one character as a folk with whom Drowned Men, Dullahans and Drathians trade. (Book 16, Ch7.11 L291)
 - Demon flying forces ambush unprotected patrols, and a [Demon Huntress] warns that patrols need heavy archer or [Mage] cover. (Book 18, Ch7.35C L309-312)
+- Demon soldiers are fighters of the Demons, and one wears leather armor and has a strange, half-melted-looking face. (Book 2, Ch1.01C L170-171)
+### Demon soldier: Appearance
+- A Demon soldier has a face like leather, two horns curving downwards and bright green eyes. (Book 6, Ch1.03C L538)
+- A Demon soldier has no whites in his eyes, only green sclera with yellow diamond-shaped pupils, and cloven feet. (Book 6, Ch1.03C L548,L571)
+### Demon soldier: Encounters
+- {event} The narrator finds himself standing in a ring of dead Demon soldiers, and the last one flinches when the narrator turns to him, and he dies with the word "Monster". (Book 2, Ch1.01C L167-174)
+- {event} A Demon soldier with a bloody sword slashes the Fool's belly open, picks up a key near a second gutted body in armor, unlocks the door the Fool was guarding and rushes in at Princess Erille. (Book 6, Ch1.03C L539-544,L554-556)
+- A second Demon soldier with two knives attacks the narrator, and they fight on the floor of the room. (Book 6, Ch1.03C L566-571)
 
 ## Harpies
 - Harpies were an indigenous people of Izril, with a nation of their own, and are now believed dead. (Book 4, Ch3.35 L108; Book 18, Ch7.33I L3)

@@ -1,6 +1,6 @@
 # TODO: current stage
 
-**Where we are (2026-12-02):** Phases 0-2 done. Phase 3.1-3.5 done: 732 files, 24,443 claims, lint 0 errors and 0 warnings. 3.6 foundations pass 2 done (3.6a-3.6i). Next up: **3.7a**, the start of **3.7 consistency + depth**, then **Phase 4 verification**. Milestones and gates are in `ROADMAP.md`; this file breaks the open milestones into tasks.
+**Where we are (2026-12-02):** Phases 0-2 done. Phase 3.1-3.5 done. 3.6 foundations pass 2 done (3.6a-3.6i). 3.7a done (duplicate files merged): 695 files, 24,419 claims, lint 0 errors and 0 warnings. Next up: **3.7b** in **3.7 consistency + depth**, then **Phase 4 verification**. Milestones and gates are in `ROADMAP.md`; this file breaks the open milestones into tasks.
 
 **Task rules.** One task = one session. Each ends with: lint 0 errors (`python -I src/tools/lint_entities.py`), `--emit` re-run when claims changed, a `CHANGELOG.md` entry, the deferral rows it closes marked `done`, anything it puts off logged in `DEFERRALS.md`. Every new claim is read in the text first (`rd.py`, `show_claims.py`). Commit or push only when Gabe asks. If a task runs long, stop at a clean file boundary and split the rest into a new lettered task here.
 
@@ -20,8 +20,8 @@ Each task deepens one foundation file from the gap list in its deferral row, rea
 
 ## 3.7 Consistency + depth (D-012)
 Consistency first, so the depth work lands in clean files.
-- [ ] 3.7a Duplicate and overlapping files: merge or cross-link the DEF-039 list; apply the DEF-023 follow-ups; check kept pairs for duplicates with `fold_suggest.py` (DEF-022)
-- [ ] 3.7b Homonym splits (DEF-041), text inconsistencies documented as claims or open questions (DEF-040), writer gaps from the hand-offs (DEF-048)
+- [x] 3.7a Duplicate and overlapping files: merge or cross-link the DEF-039 list; apply the DEF-023 follow-ups; check kept pairs for duplicates with `fold_suggest.py` (DEF-022). Done 2026-12-02: 33 merges, 37 files removed (27 duplicate entity files, 10 Creatures/Species files folded into 05-07 per D-011), 25 duplicate claims folded with their cites, 0 cites lost (`check_merges.py`); D-027, residue DEF-063
+- [ ] 3.7b Homonym splits (DEF-041) and the identity questions from DEF-063 (Princess, Goblin army), text inconsistencies documented as claims or open questions (DEF-040), writer gaps from the hand-offs (DEF-048)
 - [ ] 3.7c Split the 176 bullets over 45 words into single-fact bullets, same cites narrowed (DEF-044)
 - [ ] 3.7d Rewrite the 419 pronoun-led bullets to name their subject (DEF-046)
 - [ ] 3.7e Erin and Ryoka: supersession claims across parts, helped by a `[Class] Level N` matcher (DEF-028, S-09)

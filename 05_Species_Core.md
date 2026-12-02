@@ -2,7 +2,6 @@
 > Scope: the six core peoples of southern Izril and their neighbours (biology, society, history, relations, change over books); every other sentient species is in 06_Species_Other.md.
 > Keys: Humans, Earthers, Drakes, Gnolls, Antinium, Goblins, Raskghar
 > See also: 06_Species_Other.md, 07_Creatures_and_Monsters.md, 04_Cosmology_Gods_Names_Dungeons.md
-
 ## Humans
 - Humans live across the entire northern part of the continent, up to where the mountain range starts, according to Selys's map. (Book 1, Ch1.28 L225-226)
 - Selys says Humans are lots of the adventurers, most in fact, though the rowdy group in question was Drakes from down south. (Book 1, Ch1.28 L203-206,L209)
@@ -325,6 +324,14 @@
 - The Twisted Queen tried to give her Soldiers Creler armor, but toxins and acids in it consumed them and Creler eggs in the material caused an outbreak. (Book 18, Ch7.39A L1304-1305)
 - {belief} The Twisted Queen says the flaw of the Hives is Queens, which are too large to move, and that her completed project means the Antinium no longer need her. (Book 18, Ch7.39A L1320,L1326)
 - {event} Lism offers the Antinium six square miles above ground, digging no deeper than ten feet, and Belgrade takes the offer to the Free Queen and Xrn. (Book 19, Ch7.51 L1134,L1139,L1146)
+- Klbkch says Listeners are a specialized breed of Antinium developed within the Hive that can listen to movements and sounds at extreme range and, given instructions and time, monitor individuals. (Book 2, Ch2.34 L268)
+- Klbkch says a few Listeners were allocated to his Hive, that their existence is not a secret, and that they were revealed during the Second Antinium War along with a few other types. (Book 2, Ch2.34 L271)
+- Klbkch says only Soldiers and Workers are allowed within the Hive in Liscor. (Book 2, Ch2.34 L271)
+- Klbkch tells the Queen that Listeners to the south report a group of Gnoll warriors of the Silverfang Tribe heading toward Liscor, led by a high-level warrior. (Book 2, Ch2.15 L36)
+### Listeners: Nature
+- An Antinium Listener is a rare subtype of Antinium used by the Hive, built only to listen to sounds, and can pick up a conversation five miles away in a quiet room. (Book 11, Ch6.29 L10)
+- Listeners have short lives because their sensory organs overload and they die, quickly even for Antinium. (Book 11, Ch6.29 L10)
+- The Listeners' scrawls record conversations in full, along with marching feet, animals, magic and underground water, and Klbkch scans them each day. (Book 11, Ch6.29 L11)
 
 ## Goblins
 - Goblins are small, wiry and muscled, with pointed ears, carrot-like noses, two rows of shark-like teeth and glowing blood-red eyes. (Book 1, Ch1.03 L5-11)
@@ -333,7 +340,6 @@
 - A Hobgoblin who comes to Lyonette's table is taller than either a Drake or a Human, and the five Redfang Hobgoblins sparring outside the inn are each taller than Erin, each green, and each strong and fit. (Book 6, Ch4.40L L189; Book 7, Ch5.07 L20)
 - The huge Hob leading the Goblin attack is not fat but round and made of muscle, taller than anyone but Durene, and stronger too. (Book 5, Ch4.23E L231,L245)
 - Erin sees a huge Hobgoblin at least nine feet tall, maybe taller, leading a group of Hobgoblins that are all larger than normal. (Book 9, Ch5.62 L215)
-- Most tribes have around one Hobgoblin. (Book 2, Ch2.00G L146)
 - Cave Goblins are smaller, more ragged and far paler than surface Goblins, with pale green skin, glowing red eyes and hunched forms. (Book 5, Ch4.08T L362)
 - Goblins have over twenty words for death and treat it as a probability or inevitability. (Book 2, Ch2.00G L60-61)
 - Goblins can level but rarely live long enough to gain more than one or two levels. (Book 2, Ch2.00G L141-143)
@@ -392,8 +398,6 @@
 - The Mountain City Tribe dug out a fortress that is a copy of Tremborag's mountain, in which Goblins eat and play chess at stone benches and tables. (Book 16, Ch7.12G L198)
 
 ## Goblins: Hobs, names and the Redfang Tribe (Books 2-19)
-- Hobgoblins are Goblins who suddenly enter a growth spurt: strong Goblins or Chieftains begin eating twice their weight each day and grow to Human height or larger. (Book 2, Ch2.00G L145)
-- Hobs lead tribes and are a tribe's shock troops, and Rags levelled as much as any Hob without growing, which sometimes happens. (Book 2, Ch2.00G L146-147)
 - {state} Six Redfang warriors all become Hobs within a week, nearly doubling in height in days and starving as they grow. (Book 6, Ch4.33 L214-217)
 - Ulvama says only Shamans can give names, so a name given by a Human is not a proper name. (Book 4, Ch3.28G L149,L152)
 - The Gold Stone Chieftain has no name, because his tribe had no [Shaman], and [Shamans] are rare. (Book 4, Ch3.26G L127)
@@ -412,6 +416,15 @@
 - Velan hid a treasure in the High Passes that cannot be found without both of two keys, and Garen found one of them. (Book 9, Ch5.50G L290,L293; Book 16, Ch7.12G L828)
 - Teriarch says Garen once challenged him during an audience about the key and was removed. (Book 16, Ch7.12G L866)
 - {state} Relc is credited with killing Garen Redfang at Liscor, but says Garen chose where to die. (Book 10, Ch6.08 L570; Book 11, ChInterlude_Embria L905)
+- Hobgoblins are Goblins that enter a sudden growth spurt, begin eating twice their weight each day, and grow constantly until they are as tall as Humans and in some cases twice as wide. (Book 2, Ch2.00G L145)
+- The Goblins who become Hobgoblins are Chieftains or Goblins stronger, faster or tougher than normal. (Book 2, Ch2.00G L145)
+- Hobgoblins are the leaders of tribes, the shock troopers of a Goblin group and the only way Goblins can take on deadly monsters. (Book 2, Ch2.00G L146)
+- Most Goblin tribes have around one Hobgoblin, and the Flooded Waters tribe's single Hob was their Chief until Erin killed him. (Book 2, Ch2.00G L146)
+- Rags has leveled as much as any Hob but has not grown bigger, which sometimes happens. (Book 2, Ch2.00G L144,L147)
+### Hobgoblin: Book 5
+- {event} In the attack on Durene's village a Hobgoblin, round and made of muscle and taller than anyone but Durene, smashes the wooden barricades with brute strength and cuts down a Celestial Tracker. (Book 5, Ch4.23E L245-246)
+- The Hobgoblin fights Durene with a sword and a shield and moves with trained grace, and he wounds her deeply on the side and along one breast. (Book 5, Ch4.23E L303-304)
+- {event} Durene lets his sword bite into her left arm and shatters his shield, arm and head with her club, killing him. (Book 5, Ch4.23E L305-306)
 
 ## Raskghar
 - {belief} Krshia says it is said that Gnolls dug deep to survive and hid in caverns, that some of them changed there, and that those who changed became the Raskghar. (Book 6, Ch4.36O L110-115,L129)
@@ -443,8 +456,7 @@
 - The ritual Raskghar's eyes glow, she grows taller with longer fangs and claws, and she gains fierce, bright intelligence. (Book 8, Ch5.39 L146)
 - {belief} Elirr says old Gnoll legends were incomplete and the Raskghar gained strength from such rituals, perhaps through forbidden blood magic. (Book 8, Ch5.42 L580,L584)
 - Calruz says he fell into a Raskghar graveyard after losing his arm, killed their sleeping Chieftain, and was made Chieftain after a vote. (Book 8, Ch5.42 L109,L126)
-- {event} Twenty Gnolls are sacrificed at the altar, after which twenty one awakened Raskghar stand together. (Book 8, Ch5.43 L148,L150)
-- After the sacrifices, the awakened Raskghar Nokha tells the captive Gnolls "We are whole." (Book 8, Ch5.43 L158,L161)
+- After the sacrifices, the awakened Raskghar Nokha tells the captive Gnolls "We are whole." (Book 8, Ch5.43 L158,L160-161)
 - The other Raskghar defer to the awakened like children to adults, and the lesser Raskghar give way to them at once. (Book 8, Ch5.43 L152,L162)
 - {event} Sick with the others, Nokha kills Mr. Soot and his five Gnoll bodyguards, eats their hearts, and is the only one of her group who is Awakened. (Book 17, ChInterlude_The_Gecko_of_Illusions L1082-1083,L1089,L1098,L1100)
 - {belief} Nokha says the surface-people made the Raskghar sick and the Raskghar must learn from them. (Book 17, ChInterlude_The_Gecko_of_Illusions L1103,L1105)
@@ -456,3 +468,11 @@
 - Grand Strategist Chaldion takes the Raskghar prisoners to Pallass, where they will be tried and those responsible executed. (Book 19, Ch7.52 L1399,L1401)
 - Chaldion rates a regular Raskghar at about a Level 15 Gnoll [Warrior] outside the full moon, and Level 20 at best with their increased abilities. (Book 19, Ch7.53 L520)
 - Pallass's General Duln plans to put young Raskghar through military training to see whether they can serve as [Soldiers]. (Book 19, Ch7.53 L534,L536)
+- The awakened Raskghar are Raskghar who underwent a ritual and call themselves awakened. (Book 8, Ch5.42 L633-634)
+- {event} In the ritual, twenty Gnolls are killed on a stone altar, and the chosen Raskghar tear open their chests, eat their hearts, and change, leaving twenty-one Raskghar standing together. (Book 8, Ch5.43 L148-150)
+- Calruz inspects the twenty-one and approves. (Book 8, Ch5.43 L151-152)
+### Awakened Raskghar: Behaviour
+- A large female awakened Raskghar who performed the ritual claims to be stronger, smarter and faster than before, hungry for battle, and able to speak language. (Book 8, Ch5.42 L632-636)
+- She brings Calruz the head of a giant Face-Eater Moth mother, killed with sixteen others, and says she has found a treasure site that may be opened. (Book 8, Ch5.42 L637-641)
+- She says more rituals will mean more awakened Raskghar. (Book 8, Ch5.42 L641)
+- The lesser Raskghar give way to the awakened, and the Raskghar then mate in a frenzy that fills the night. (Book 8, Ch5.43 L162-165)
