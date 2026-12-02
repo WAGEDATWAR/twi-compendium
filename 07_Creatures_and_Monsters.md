@@ -85,6 +85,13 @@
 - During the Creler Wars over eight hundred Silver-rank teams killed Adult Crelers, and the first Blighted King was one of the individuals who passed Level 80. (Book 14, Ch6.68 L20)
 - An Adult Creler speaks without words into the mind of its prey, in the same language as Skinner, and gloats at Yvlon. (Book 14, Ch6.66H L2-5)
 - The Silver-rank Horns of Hammerad are hailed as Hell's Wardens after they kill an Adult Creler. (Book 14, Ch6.67 L71; Book 14, Ch6.67 L87; Book 14, Ch6.68 L14)
+- At the edge of the Bloodfields an Adult Creler breaks through layered magical barriers and Ceria Springwalker's [Ice Walls] and tears the Drake Isceil to pieces. (Book 14, Ch6.66H L113-115)
+- An Adult Creler's body is armour throughout, with no weak underbelly or gaps, dozens of sunken eyes, and long cutting limbs sharper than steel. (Book 14, Ch6.66H L135,L139)
+- Yvlon Byres's enchanted Sword of Weight rebounds off an Adult Creler's head armour three times, and the Adult then severs her right arm. (Book 14, Ch6.66H L136-147)
+- Creler poison eats away at wounded adventurers and makes their healing and stamina potions fail. (Book 14, Ch6.66H L224-228)
+- Yvlon Byres cuts an opening into the Adult Creler's head, and Ksmvr drops onto the wound and drives her sword into its brain. (Book 14, Ch6.66H L608-610; Book 14, Ch6.66H L628-629)
+- With its brain stem torn apart the Adult Creler keeps crawling aimlessly, and Grimalkin finishes its still-living mind with a spell, saying it might have repaired itself and the body must be burned. (Book 14, Ch6.66H L636-637; Book 14, Ch6.66H L676-681)
+- {belief} Az'kerash calls the Adult Creler the bane of [Mages]. (Book 16, Ch7.14T L177)
 
 ## Face-Eater Moths
 - Face-Eater Moths are large insects that the dungeon houses, so big that one has to crawl down a tunnel. (Book 6, Ch4.40L L32)
@@ -213,6 +220,18 @@
 - The undead that enter the tunnels for the Goblin Lord's army are mainly zombies, a few skeletons, Ghouls in small packs and a handful of the deadly Draug. (Book 8, Ch5.31G L81)
 - Undead Goblin children explode when killed, and early blasts kill dozens of defenders. (Book 8, Ch5.31G L82-84)
 - Over a hundred thousand undead, maybe closer to two hundred thousand, surround the inn, and adventurers kill them by the thousands each day. (Book 10, Ch6.02 L176)
+- {belief} Fetohep of Khelt says he is a Revenant, one of the few undead who keep the will they had in life, that he does not level but has all his old Skills, and that other Revenants are consumed by grudges and hatred of the living. (Book 13, Ch6.55K L122)
+- An undead frigate crewed by zombies and skeletons attacks Wil Kallinad's ship near the Kraken's Pass, and the [Storm Captain] Lasc says a [Necromancer] or a death-artifact must be on board. (Book 17, ChInterlude_Strategists_at_Sea_Pt._1 L1285-1289)
+- {belief} A [Storm Sailor] says undead ships always have a Revenant as captain, and Yerranola describes a Revenant as a thinking undead, a trapped soul that may use Skills and is far stronger. (Book 17, ChInterlude_Strategists_at_Sea_Pt._1 L1292-1295)
+- A Revenant undead captain fights with a [Fencer]'s grace until a [Pirate Captain] disarms it and cuts it in half. (Book 17, ChInterlude_Strategists_at_Sea_Pt._1 L1419)
+- Without a [Necromancer] undead are generally weak, though Revenants, ghost-types and unique undead with minds are exceptions. (Book 18, Ch7.36C L9)
+
+## Frostmarrow Behemoth (Book 14)
+- A Frostmarrow Behemoth is bone coated in ice, made when Ceria Springwalker and Pisces merge her ice magic and his necromancy by thought over the broken bones of Pisces's Bone Behemoth. (Book 14, Ch6.66H L564-575)
+- The Frostmarrow Behemoth breathes frost and hammers an Adult Creler down, and Perril Chandler names it as he watches. (Book 14, Ch6.66H L575-583)
+- A Frostmarrow Behemoth is neither a Bone Behemoth nor a Frost Golem but magic made of two elements. (Book 14, Ch6.66H L581)
+- {belief} Az'kerash calls it grand magic beyond both casters' levels, possible only with utmost trust between two [Mages] who truly link their magic, and says they summoned it poorly as a spontaneous magical combination. (Book 16, Ch7.14T L179-180; Book 14, Ch6.68 L447)
+- {belief} Ryoka Griffin says the Frostmarrow Behemoth her friends conjured was only about thirty feet tall and that one of the two casters was below Level 30. (Book 18, Ch7.41 L107)
 
 ## Stone Starers
 - Stone Starers are monsters covered in a thick stone shell, with only a front resembling a black eye with a white pupil exposed. (Book 8, Ch5.40 L210)
@@ -264,6 +283,12 @@
 - Mothbear flesh is eaten by Goblins as a stew ingredient. (Book 6, Ch4.32G L38)
 - In a Drake child's story, a hero's sword slays a Mothbear, a Wyvern and a horde of undead. (Book 6, Ch4.42L L198)
 - Hunters must make sure bears they hunt are not Mothbears. (Book 5, Ch4.27H L227)
+- Mothbears are named as monsters Silver-rank adventurers duel and need good equipment to fight. (Book 2, Ch2.00H L11; Book 2, Ch2.27 L405)
+- No lone Mothbear would attack a vast Goblin tribe, even if it were starving. (Book 4, Ch3.31G L112)
+- A Mothbear clan sixty miles along the Vail Forest is overactive, and Tyrion Veltras rides out at night to hunt it. (Book 17, Ch7.24 L421)
+- An illustrated tale shows a Bronze-rank Yvlon Byres with the Silver Spears slaying a Mothbear that plagued a village in the Byres lands. (Book 19, Ch7.45 L460)
+- {belief} A reader of the tale judges its Mothbear nearly half again as large as the average of its species, about fourteen feet tall, though the real Mothbear was much smaller than the illustration. (Book 19, Ch7.45 L462; Book 19, Ch7.45 L483)
+- Ylawes Byres slew a pair of Mothbears when he was a Silver-rank adventurer. (Book 18, Ch7.37 L957)
 
 ## Wild Boars and Wolves
 - A herd of wild boars is led by an alpha through the snow and forages for food in winter. (Book 2, Ch2.01T L167-168)
@@ -303,6 +328,55 @@
 - The fungus nest is sealed off, and Calruz says that if it had a chance to spread it would be deadly, since half the spores shown to him are toxic and some explode. (Book 8, Ch5.42 L235)
 - Natural springs inside the dungeon provide water for its many monsters. (Book 8, Ch5.42 L247)
 - Reports on the dungeon mention infested monsters possibly derived from ancient Drakes and at least one more boss-class guardian monster. (Book 9, Ch5.49 L80)
+
+## Griffins
+- Griffons are a breed of hunting dog, and Griffon Hunt is named after the dog, not the beast Griffin, though Halrac and Ulrien used to hunt Griffins. (Book 4, Ch3.32 L395-399)
+- Halrac says griffons sniff out Griffin nests and bark to provoke them; too small to be a meal, they taunt the flying monster into attacking, which is how Griffon Hunt ambushed Griffins. (Book 19, Ch7.55E L752-754)
+- Typhenous's Tier 5 spell [Valmira's Comet Storm] was Griffon Hunt's trump card against Griffin flights when outnumbered. (Book 8, Ch5.29 L244; Book 8, Ch5.29 L255-257)
+- Griffon Hunt poisoned Griffin nests and killed hundreds of Griffins when adventurers and local armies could not, but Typhenous's plague spells got out of control, killing almost every livestock animal and sickening three cities. (Book 8, Ch5.40 L494-497)
+- Elirr says he has handled Griffin babies but could barely tame a Griffin, and only to the most basic social functions. (Book 10, Ch6.08 L488; Book 10, Ch6.08 L518)
+- Travelling performers reenact Gold-rank adventurers slaying a whole nest of Griffins that preyed on a town. (Book 3, Ch3.16 L326)
+- {belief} Niers Astoragon says a Level 60 Fraerling [Warrior] can kill even a Griffin. (Book 13, ChInterlude_The_Titans_Question L553)
+- Kaliv's Griffin Queen Novakya summons eight hundred Griffin Riders against the Order of Seasons, and her [General] rides the Imperial Griffin. (Book 12, Ch6.44E L291-292)
+- Kaliv's Griffins attack with their talons, and the Winter's Watcher meets the first Griffin's talons with a sword. (Book 12, Ch6.44E L1049)
+- The Royal Griffin, the Griffin Prince's mount, is the largest of its kind. (Book 17, Ch7.21KQ L892)
+- Lillian Woods, a [Griffin Raider] in the Griffin Prince's escort, rides a Griffin named Knives. (Book 17, Ch7.21KQ L897; Book 17, Ch7.21KQ L935-936)
+- {belief} Belavierr says a thousand Griffins bearing riders once flew against her in violation of their treaty. (Book 12, Ch6.43E L729)
+- Pryde Ulta once imported a Griffin in hopes of riding it. (Book 14, ChInterlude_Talia L401)
+- Griffinfeather cloth is named among precious materials beside silk and satin. (Book 10, Ch6.02 L47)
+
+## Horses and Mounts
+- {belief} Klbkch says Liscor keeps many pigs, sheep and horses, while its herds are usually kept in villages north of the city. (Book 1, Ch1.23 L121-122)
+- Walta, capital of Lady Bethal's lands, is a horse-city of stables, training and breeding, and Walta horses are the superior stock sought for warhorses and good riding horses. (Book 12, Ch6.35 L107-108)
+- Horses are incredibly valuable in a world where mass transport means wagons. (Book 12, Ch6.35 L108)
+- It is tradition for at least one rider in each company of Oteslia's Winged Riders to ride a Pegasus, a winged horse, and the last of the breed live in Oteslia. (Book 9, Ch5.60 L18-22)
+- Carn Wolves ride lower to the ground than horses and scare them, so Redfang wolf riders can tear a mounted brigade apart. (Book 7, Ch5.19G L117-119)
+- Goblins of the Goblin Lord's army ride ponies and Shield Spiders. (Book 3, Ch3.17T L275)
+- Kaliv, a mountain kingdom, uses and breeds giant rams beside its [Griffin Riders] and needs farmland to feed them. (Book 17, Ch7.21KQ L864)
+- Magnolia Reinhart's carriage is drawn by magic horses. (Book 3, Ch3.10 L244)
+- {belief} Durene says a gift horse could be a dangerous Dresh Horse, and the narrator does not know what one is. (Book 5, Ch4.23E L427-429)
+
+## Rockmites
+- Rockmites are small eyeless bugs that swarm cave walls in thousands, widening their tunnels with strong jaws and a stone-dissolving acid too weak for combat. (Book 10, Ch6.09 L396; Book 10, Ch6.09 L401)
+- Rockmites live on lichen that grows in their nests and the small insects it draws, and hollow out huge nests in quiet. (Book 10, Ch6.09 L397)
+- Rockmites are not predators: an intruder who stays still and clicks loudly is judged neither food nor danger and left alone, but a careless one may be bitten. (Book 10, Ch6.09 L403-408)
+- Rockmites are territorial and can advance on an intruder in a rolling wave to engulf him. (Book 10, Ch6.10 L319-325; Book 12, ChInterlude_Numbtongue_Pt.1 L260)
+- Numbtongue calms agitated Rockmites with his guitar and song. (Book 10, Ch6.10 L327; Book 10, Ch6.10 L341-345; Book 12, ChInterlude_Numbtongue_Pt.1 L264-267)
+- Rockmites gravitate to magic and minerals, and some that feasted on a gold nugget have gold-plated shells. (Book 12, ChInterlude_Numbtongue_Pt.1 L268-269; Book 12, ChInterlude_Numbtongue_Pt.1 L273)
+- Rockmites flee sunlight. (Book 12, ChInterlude_Numbtongue_Pt.1 L271-273)
+
+## Serpent-Titan (Book 18)
+- A titan made of vast coiling serpents or worms, each the size of a giant tree, forms a roughly humanoid figure that walks from Monarch's Pass toward the Blighted Kingdom's 5th Wall, each step covering hundreds of feet. (Book 18, Ch7.34C L1414; Book 18, Ch7.34C L1419-1427)
+- The titan sheds layers like cartilage as it walks, shrinking, and each shed layer forms a larger clone of it. (Book 18, Ch7.34C L1441-1452)
+- The Bastion-General Zavarial names it Serpent-Titan and reports that each instance is a clone; bringing down one instance takes 89 spells, estimated Tier 3-5. (Book 18, Ch7.35C L25; Book 18, Ch7.35C L29-30)
+- Other monsters do not attack the serpent-titans and only move out of their way. (Book 18, Ch7.35C L57)
+- Zavarial opens a Tier 7 Scroll against the serpent-titan, and snow falls across the walls. (Book 18, Ch7.35C L189-190; Book 18, Ch7.35C L198)
+- A [Naturalist] names the creatures Zavaral-swarms, and the Blighted Kingdom fears some escaped and could be bred to send titans every month. (Book 18, Ch7.35C L731-734)
+
+## Rarely named monsters
+- Eater Goats are said to take down anything that moves, including Shield Spiders, Mothbears, Armored Crawlers and Wyverns. (Book 6, Ch4.33 L206)
+- The Horns of Hammerad once met a Mothbear and then a group of Yellow Shamblers at Albez. (Book 3, Ch3.02H L151)
+- [Miners] can evade the huge eye-based stone monsters, but Crelers and Rockmites need different tactics. (Book 18, Ch7.33I L432)
 
 ## Livestock
 - Fierre's family are local farmers whose livestock, such as the sheep Fluffles the Sixth, tend to wander indoors. (Book 19, Ch7.45 L85-88)
