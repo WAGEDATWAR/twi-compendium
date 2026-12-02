@@ -15,7 +15,7 @@ Each task deepens one foundation file from the gap list in its deferral row, rea
 - [x] 3.6e `05_Species_Core.md` part 1: Humans, Drakes, Gnolls (DEF-033). Done 2026-12-02: +61 claims; city descriptions left in `Entities/Places` (D-022); unsettled points and residue logged as DEF-058
 - [x] 3.6f `05_Species_Core.md` part 2: Antinium Books 9-17, Goblins, Raskghar (DEF-033). Done 2026-12-02: +87 claims; individual Antinium, Goblin and Raskghar bios stay in entity files (D-023); unsettled points and residue logged as DEF-059
 - [ ] 3.6g `06_Species_Other.md` part 1: new sections for Golems as people, Trolls, Gnomes, Wyvern society (DEF-034)
-- [ ] 3.6h `06_Species_Other.md` part 2: Books 8-19 for existing sections; Fae, Vampire/Drakle, Minotaur, Dwarf, Garuda, String People (DEF-034)
+- [x] 3.6h `06_Species_Other.md` part 2: Books 8-19 for existing sections; Fae, Vampire/Drakle, Minotaur, Dwarf, Garuda, String People (DEF-034). Done 2026-12-02: +94 claims; speaker-held history kept as attributed claims (D-024); residue DEF-060
 - [ ] 3.6i `07_Creatures_and_Monsters.md` gaps (DEF-035) and the twelve source conflicts written as paired claims plus `open_questions.md` entries (DEF-036)
 
 ## 3.7 Consistency + depth (D-012)
