@@ -1,6 +1,6 @@
 # Gnoll tribes
 > Type: org | Also called: Gnolls of Issiysil | First appears: Book 2, ChS02_The_Antinium_Wars_Pt.1
-> See also: Stone Spears, Goblin army
+> See also: Stone Spears, Reiss's army
 ## Overview
 - The Gnoll tribes of the plains and swamps reacted to the Antinium threat faster than the Drake city-states, and over a hundred tribes sent warriors to form a massive army. (Book 2, ChS02_The_Antinium_Wars_Pt.1 L89)
 - {event} In its first major engagement an army of twenty thousand Gnolls routed a force of nearly eighty thousand Antinium in a battle lasting a day. (Book 2, ChS02_The_Antinium_Wars_Pt.1 L90)

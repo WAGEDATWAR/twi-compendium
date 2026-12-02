@@ -1,5 +1,5 @@
 # Lyonette du Marquin
-> Type: person | Also called: Lyon; Lyonette Marquin; Lyonette du Marquin; Miss Lyon; the Princess | First appears: Book 2, Ch2.21
+> Type: person | Also called: Lyon; Lyonette Marquin; Lyonette du Marquin; Miss Lyon; the Princess | First appears: Book 2, Ch2.18
 > See also: Erin Solstice, Mrsha, Pawn, Krshia, Brunkr, Magnolia Reinhart, Klbkch, The Wandering Inn
 ## Overview
 - Lyonette is a young Human woman who is eighteen years old, and a [Princess] of a Terandrian kingdom. (Book 2, Ch2.35 L2; Book 5, Ch4.14L L10)
@@ -32,6 +32,13 @@
 - Lyonette thinks her father probably sent search parties only as far as the shores of Terandria. (Book 2, Ch2.35 L19)
 - Lyonette knows a light-ball spell even though she does not have the [Mage] class. (Book 2, Ch2.35 L264)
 - {state} Lyonette gains another [Barmaid] level and the Skill [Basic Cooking]. (Book 2, Ch2.36 L268-270)
+## Stealing in Liscor (Book 2)
+- {reveal} The Human girl Krshia trapped as a thief, whose ring destroyed Krshia's shop, is Lyonette du Marquin. (Book 2, Ch2.19 L251; Book 2, Ch2.34 L240)
+- Before Erin takes her in, Lyonette is a starving [Princess] stealing from Liscor's market stalls in the winter chill, using her last few charges of [Invisibility] and spells to open locks. (Book 2, Ch2.18 L482-484)
+- Lyonette believes richness is her birthright and that she deserves everything she takes. (Book 2, Ch2.18 L484)
+- Krshia catches her, noting that invisibility is not enough against the Gnolls' sense of smell. (Book 2, Ch2.18 L487-491)
+- Lyonette's invisibility breaks, and in fear she fires a ring and screams "Ignis!", whose fireball destroys a stall and engulfs the Gnoll. (Book 2, Ch2.18 L493-500)
+- Gnolls seize Lyonette from behind, capturing her hand and ring. (Book 2, Ch2.18 L502-503)
 ## What she did to Krshia
 - {rel} Krshia says Lyonette destroyed something precious her clan had laboured for years to build. (Book 2, Ch2.33 L335)
 - Krshia says the damage Lyonette caused is equivalent to fifty thousand gold coins. (Book 2, Ch2.33 L350-351)
