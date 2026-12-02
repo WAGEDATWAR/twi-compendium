@@ -4,6 +4,7 @@
 ## Overview
 - Ulrien is the Captain of Griffon Hunt and a Gold-rank adventurer. (Book 2, Ch2.22 L194)
 - Ulrien wields an enchanted greatsword, and several enchanted rings take the force of blows when he fights without armor. (Book 2, Ch2.22 L194-195)
+- The text first names Griffon Hunt's greatsword-wielding leader Ulric, and still once calls him Ulric in the chapter where he becomes Ulrien. (Book 2, Ch2.01T L184; Book 2, Ch2.22 L255-257)
 - Ulrien is incredibly strong, strong enough to swing his greatsword around like it was nothing. (Book 5, Ch4.19 L193)
 - Halrac once saw Ulrien beat a Minotaur in arm-wrestling. (Book 5, Ch4.19 L193)
 - Ulrien's enchanted greatsword can be swung all day without chipping the blade or hilt. (Book 5, Ch4.19 L184)

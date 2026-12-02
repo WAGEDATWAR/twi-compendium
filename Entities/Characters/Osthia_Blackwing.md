@@ -55,6 +55,8 @@
 - Osthia identifies herself as [Captain] of Pallass' 5th Oldblood Winged Division. (Book 9, ChInterlude_B09_1 L255)
 ## Under Ilvriss' protection
 - {state} Osthia's scales are dyed blue and she is given a fake name, Osthmissa Shieldscale, which Ilvriss gave to Olesm. (Book 10, Ch6.11 L383,L388)
+- Ilvriss introduces his new aide to Zevara as Major Asrira Shieldscale, born in Salazsar, who came with a detachment bound for Liscor and stayed on alone. (Book 10, Ch6.02 L300-303)
+- Ilvriss cannot remember at first what cover name he gave Olesm, so Osthia's disguise carries two names in the text: Asrira Shieldscale and Osthmissa Shieldscale. (Book 10, Ch6.02 L303; Book 10, Ch6.11 L388; Book 13, Ch6.50I L433,L442)
 - Osthia says Reiss was sure his master could cast at least Tier 7 spells, probably Tier 8. (Book 10, Ch6.11 L384)
 - Osthia now sits in military posture, her shackles gone and her muscles recovered. (Book 10, Ch6.11 L387)
 - Osthia is disguised as Captain Asrira Shieldscale in Salazsar, with yellow scales under the dye. (Book 13, Ch6.50I L433-434,L442)
