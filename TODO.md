@@ -1,6 +1,6 @@
 # TODO: current stage
 
-**Where we are (2026-12-02):** Phases 0-2 done. Phase 3.1-3.5 done: 732 files, 23,970 claims, lint 0 errors and 0 warnings. 3.6a, 3.6b, 3.6c and 3.6e done. Next up: **3.6d**, the rest of **3.6 foundations pass 2**, then **3.7 consistency + depth**, then **Phase 4 verification**. Milestones and gates are in `ROADMAP.md`; this file breaks the open milestones into tasks.
+**Where we are (2026-12-02):** Phases 0-2 done. Phase 3.1-3.5 done: 732 files, 24,114 claims, lint 0 errors and 0 warnings. 3.6a, 3.6b, 3.6c, 3.6d and 3.6e done. Next up: **3.6f**, the rest of **3.6 foundations pass 2**, then **3.7 consistency + depth**, then **Phase 4 verification**. Milestones and gates are in `ROADMAP.md`; this file breaks the open milestones into tasks.
 
 **Task rules.** One task = one session. Each ends with: lint 0 errors (`python -I src/tools/lint_entities.py`), `--emit` re-run when claims changed, a `CHANGELOG.md` entry, the deferral rows it closes marked `done`, anything it puts off logged in `DEFERRALS.md`. Every new claim is read in the text first (`rd.py`, `show_claims.py`). Commit or push only when Gabe asks. If a task runs long, stop at a clean file boundary and split the rest into a new lettered task here.
 
@@ -11,8 +11,8 @@ Each task deepens one foundation file from the gap list in its deferral row, rea
 - [x] 3.6a `01_World_Primer.md`: calendar, side-arc spines, peoples and institutions, bronze coin rate (DEF-029). Done 2026-12-02: +78 claims; what the text does not give is logged as DEF-052, uncovered side arcs as DEF-053
 - [x] 3.6b `02_Levels_Classes_Skills.md`: Books 14-18 class changes, [Hero] after Book 2, Prisoner skills, titles, level cap evidence (DEF-030). Done 2026-12-02: +51 claims; unsettled points logged as DEF-054
 - [x] 3.6c `03_Magic.md`: Books 14-19, Mage's Guild, Faerie/Selphid/Dullahan/Lamia magic; spell catalogue scope decided with Gabe (DEF-031). Done 2026-12-02: +168 claims, catalogue of ~40 spells (D-020); rarer spells are DEF-055, residue DEF-056
-- [ ] 3.6d `04_Cosmology_Gods_Names_Dungeons.md`: Name-bearers, dragon ages, old empires, prophecy, Books 9-19 dungeons/ghosts, Noelictus arc, inn properties (DEF-032)
-- [x] 3.6e `05_Species_Core.md` part 1: Humans, Drakes, Gnolls (DEF-033). Done 2026-12-02: +61 claims; city descriptions left in `Entities/Places` (D-021); unsettled points and residue logged as DEF-057
+- [x] 3.6d `04_Cosmology_Gods_Names_Dungeons.md`: Name-bearers, dragon ages, old empires, prophecy, Books 9-19 dungeons/ghosts, Noelictus arc, inn properties (DEF-032). Done 2026-12-02: +144 claims; no Name-bearer mechanic in the text (D-021, provisional); residue DEF-057
+- [x] 3.6e `05_Species_Core.md` part 1: Humans, Drakes, Gnolls (DEF-033). Done 2026-12-02: +61 claims; city descriptions left in `Entities/Places` (D-022); unsettled points and residue logged as DEF-058
 - [ ] 3.6f `05_Species_Core.md` part 2: Antinium Books 9-17, Goblins, Raskghar (DEF-033)
 - [ ] 3.6g `06_Species_Other.md` part 1: new sections for Golems as people, Trolls, Gnomes, Wyvern society (DEF-034)
 - [ ] 3.6h `06_Species_Other.md` part 2: Books 8-19 for existing sections; Fae, Vampire/Drakle, Minotaur, Dwarf, Garuda, String People (DEF-034)
