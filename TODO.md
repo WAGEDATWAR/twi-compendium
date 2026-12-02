@@ -1,6 +1,6 @@
 # TODO: current stage
 
-**Where we are (2026-12-02):** Phases 0-2 done. Phase 3.1-3.5 done: 732 files, 24,380 claims, lint 0 errors and 0 warnings. 3.6a-3.6h done. Next up: **3.6i**, the rest of **3.6 foundations pass 2**, then **3.7 consistency + depth**, then **Phase 4 verification**. Milestones and gates are in `ROADMAP.md`; this file breaks the open milestones into tasks.
+**Where we are (2026-12-02):** Phases 0-2 done. Phase 3.1-3.5 done: 732 files, 24,443 claims, lint 0 errors and 0 warnings. 3.6 foundations pass 2 done (3.6a-3.6i). Next up: **3.7a**, the start of **3.7 consistency + depth**, then **Phase 4 verification**. Milestones and gates are in `ROADMAP.md`; this file breaks the open milestones into tasks.
 
 **Task rules.** One task = one session. Each ends with: lint 0 errors (`python -I src/tools/lint_entities.py`), `--emit` re-run when claims changed, a `CHANGELOG.md` entry, the deferral rows it closes marked `done`, anything it puts off logged in `DEFERRALS.md`. Every new claim is read in the text first (`rd.py`, `show_claims.py`). Commit or push only when Gabe asks. If a task runs long, stop at a clean file boundary and split the rest into a new lettered task here.
 
@@ -16,7 +16,7 @@ Each task deepens one foundation file from the gap list in its deferral row, rea
 - [x] 3.6f `05_Species_Core.md` part 2: Antinium Books 9-17, Goblins, Raskghar (DEF-033). Done 2026-12-02: +87 claims; individual Antinium, Goblin and Raskghar bios stay in entity files (D-023); unsettled points and residue logged as DEF-059
 - [x] 3.6g `06_Species_Other.md` part 1: new sections for Golems as people, Trolls, Gnomes, Wyvern society (DEF-034). Done 2026-12-02: +85 claims; section homes decided in D-025; residue logged as DEF-061
 - [x] 3.6h `06_Species_Other.md` part 2: Books 8-19 for existing sections; Fae, Vampire/Drakle, Minotaur, Dwarf, Garuda, String People (DEF-034). Done 2026-12-02: +94 claims; speaker-held history kept as attributed claims (D-024); residue DEF-060
-- [ ] 3.6i `07_Creatures_and_Monsters.md` gaps (DEF-035) and the twelve source conflicts written as paired claims plus `open_questions.md` entries (DEF-036)
+- [x] 3.6i `07_Creatures_and_Monsters.md` gaps (DEF-035) and the twelve source conflicts written as paired claims plus `open_questions.md` entries (DEF-036). Done 2026-12-02: +62 claims in `07`; conflict register of 13 entries in `src/ledgers/open_questions_conflicts.md` (D-026); residue DEF-062
 
 ## 3.7 Consistency + depth (D-012)
 Consistency first, so the depth work lands in clean files.

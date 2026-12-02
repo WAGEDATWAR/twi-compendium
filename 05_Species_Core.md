@@ -222,6 +222,7 @@
 - At one point only seven Queens were left out of what had been hundreds. (Book 6, ChS02_The_Antinium_Wars_Pt.3 L69)
 - Over three hundred Queens left Rhir, along with their warrior-queens and the Centenium, to flee the sleeping god, and most drowned at sea. (Book 5, Ch4.24 L189-191)
 - Of the eight Queens that survived the crossing, six remain. (Book 5, Ch4.24 L192)
+- Later the Free Queen says they were fewer than twenty when they landed on Izril, all juniors, the oldest of them an apprentice. (Book 11, Ch6.29 L848)
 - Antinium think as a hive mind, and a hundred Workers can play chess as one mind. (Book 1, Ch1.27 L151-156)
 - Pawn says the Workers felt Klbkch's and another Worker's death and remember them, since as long as one Antinium exists none truly dies. (Book 1, Ch1.27 L158-164)
 - Antinium do not level much: Workers rarely level and some never do. (Book 1, Ch1.27 L60-62)

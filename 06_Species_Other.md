@@ -75,7 +75,6 @@
 - Modern vampires are sick and losing their powers, and blood of any species does not stop the decline. (Book 12, Ch6.42E L335-337)
 - All vampires long for real people's blood, and most have tried it in secret, but they live on animal blood. (Book 12, Ch6.42E L325-330)
 - Fierre, as she walks into the shadows, is described as already getting a tan. (Book 11, Ch6.25 L168)
-- After her cure, a beam of weak sunlight through clouds burns Fierre's face lobster-red at once, where it used to take minutes, and the burn fades as Ryoka watches. (Book 18, ChInterlude_Carriages_and_Conversations L112-123)
 - Lady Suvelta Reinhart was known to the Circle of Thorns as a Vampire with levels who ruled Izril too long; her death was held to be the end of the Vampires. (Book 17, Ch7.24 L35-36)
 - Ylawes Byres, of the family that hunted vampires, dines with Ryoka and Fierre in Book 18, and Fierre hides from him. (Book 18, Ch7.37 L61-62)
 - Vampires have no shadow: Fierre hides that hers is missing, and Himilt casts none. (Book 10, Ch6.01 L230,L478)
