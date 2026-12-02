@@ -1,5 +1,5 @@
 # 01 World Primer
-> Scope: orientation for new readers - premise, the world at a glance, peoples, everyday facts, institutions, and a volume-by-volume spine of web-serial Volumes 1-7; fuller detail lives in the later files and entity pages.
+> Scope: orientation for new readers - premise, the world at a glance, peoples, everyday facts, institutions, a volume-by-volume spine of web-serial Volumes 1-7, and spines of the main side arcs; fuller detail lives in the later files and entity pages.
 > See also: 02_Levels_Classes_Skills.md, 03_Magic.md, 04_Cosmology_Gods_Names_Dungeons.md, 05_Species_Core.md, 06_Species_Other.md, 07_Creatures_and_Monsters.md
 > Keys: Erin Solstice; The Wandering Inn; Izril; Liscor; Chandrar; Rhir; Baleros; Terandria; Wistram
 
@@ -128,6 +128,12 @@
 - The String People of Chandrar once formed a single empire that unified about six thousand years earlier. (Book 10, Ch6.14K L488)
 - Ryoka's reading says the Dragons are mostly dead, with one slain every few thousand years, and Relc says Drakes are related to Dragons. (Book 4, Ch3.35 L110; Book 1, Ch1.07 L217)
 - Frost Faeries are treated by Liscor's people as a force of nature rather than as creatures. (Book 2, Ch2.10 L109)
+- On Terandria half-Elves have a reputation as thieves, criminals and child-stealers; most keep to their own communities on the edges of society and are tolerated for their Skills and levels but not liked. (Book 4, ChWistram_Days_Pt.1 L46-47)
+- {belief} Ceria says her people, the half-Elves, once ruled most of Terandria and enslaved Humans, a longstanding grudge. (Book 4, ChWistram_Days_Pt.4 L204)
+- {belief} The Lizardgirl Quexa says Lizardfolk are the biggest species on Baleros, ahead of Dullahans and Centaurs, and are not related to Drakes although they look alike. (Book 5, Ch1.03D L155)
+- Lizardfolk talk a great deal, stick together, decide things en masse and grow uneasy when outnumbered, in Kenjiro Murata's observation. (Book 5, Ch1.03D L147-149)
+- The Drowned People are a race created when ocean parasites fused with Humans or other species; many are peaceful, but some are pirates. (Book 4, ChWistram_Days_Pt.5 L383)
+- {belief} Tom, fighting a Demon raid on Rhir, judges Demons to be people with skin problems, no different from Humans. (Book 2, Ch1.01C L82)
 
 ## Everyday life: money
 - Coins in common use are gold, silver, copper and bronze. (Book 1, Ch1.14 L4; Book 1, Ch1.09 L45)
@@ -136,6 +142,13 @@
 - One gold coin is a lot for villagers; every family might have one gold coin's worth in savings. (Book 3, Ch3.11E L285)
 - Erin's first purchase, a bag of flour, oil, butter, four sausages, two onions and sugar, salt and yeast, is priced at three gold and eight silver. (Book 1, Ch1.13 L165)
 - A bathhouse in Liscor costs five copper for Drakes, with Gnolls and other furred Beastkin paying double. (Book 1, Ch1.22 L47)
+- Ryoka notes that local currencies differ by city or region, such as the Thestals of the city she is in, which differ only in weight and in the share of real silver or gold in each coin, so all are roughly silver, gold and copper coins. (Book 1, Ch1.01R L144)
+- Ryoka estimates that merchants and shopkeepers earn upwards of twenty silver coins a day even after expenses. (Book 1, Ch1.01R L143)
+- A few bronze coins buy a small snack, and ten bronze coins make a silver coin, enough for a pretty good meal. (Book 11, Ch6.25 L208)
+- Alime expects a batch of safe, non-priority deliveries to pay Ryoka about six silver coins and eight bronze for the lot, which is low, since even Street Runners can easily earn more. (Book 11, Ch6.25 L207-208)
+- Gold coins are usually embossed with the city or nation that minted them. (Book 5, Ch4.25N L279)
+- Ksmvr carries a copper penny, a denomination not always used or accepted but informally treated as currency. (Book 11, Ch6.19H L194)
+- Lady Bethal prices a farmer's corn at two or three ears per copper and works his field out at about four gold coins, seven silver and five copper. (Book 11, Ch6.26 L321-323)
 
 ## Everyday life: calendar and seasons
 - Years are counted in A.F.; Durene, a villager of Riverfarm, thinks the current year is around 22 A.F. (Book 3, Ch3.00E L90-91)
@@ -147,6 +160,19 @@
 - The Winter Solstice stands as close to a new year as this world has, in Erin's view. (Book 4, Ch3.39 L457)
 - Maran and Agnes tell Erin that the city's festival days offer candied apples, games and city-bought entertainments, that the Winter Solstice is coming and always a good time, and that it is a romantic time. (Book 3, Ch3.15 L238-243)
 - A sand hourglass is used to time the twenty minutes until dinner in an Earther company's camp. (Book 11, Ch6.20D L261-262)
+- Rerrk is a month in the Gnollish reckoning, and the Plains Gnolls drink a cup together to mark its end, a tradition they keep among themselves. (Book 14, Ch6.68 L336,L339)
+- Krshia reckons four months to a season, and Elirr guesses about two months remain until the summer solstice after a spring of four and a half months. (Book 14, Ch6.68 L346-347)
+- Liscor's Floodplains fill with water from the spring rains for two months out of the twelve, an annual event. (Book 7, Ch5.04 L2)
+- Liscor has a playground because its residents are confined to the city during the spring months. (Book 2, Ch2.34 L507)
+- Nendas is the 4th day of the week. (Book 11, Ch6.26 L796)
+- Fetohep says Khelt's people work four out of the seven days unless they want more, and spend three on their own pleasures. (Book 13, Ch6.55K L355)
+- The Emissary Trixal Therest's report on world powers is dated to the year 2 EL.R. (Book 4, ChWistram_Days_Pt.6 L2)
+- Laken Godart's first-person chapters are headed with a day number, such as Day 1, counting the days since he arrived in this world; Day 45 marks forty-five days. (Book 3, Ch3.00E L4-5; Book 3, Ch3.14 L291-293)
+- Thrissiam Blackwing's campaign against the Goblin Lord is told under headings from Day 59 to Day 67. (Book 5, Ch4.16 L2-3,L350)
+- Ryoka supposes that without clocks appointments are harder to keep, and the [Enchanter] Hedault sets her visiting hours between dawn and sunset. (Book 4, Ch3.37 L3-4)
+- Klbkch has no watch, but his internal clock is flawless. (Book 7, Ch5.03 L299)
+- Liscor celebrates a few holidays every year, many around the times holidays fall in Erin's world. (Book 3, Ch3.15 L238-240)
+- Ivolethe calls the Winter Solstice a day of power, when spirits and magic mix with the mortal plane. (Book 4, ChInterlude_B04_1 L49-51)
 
 ## Everyday life: travel and communication
 - Runners deliver quickly, and merchants, caravans and ship captains also carry letters between cities and continents for a few coppers. (Book 1, Ch1.31 L147,L153)
@@ -174,6 +200,15 @@
 - Reynold says the [Lords] and [Ladies] of the Five Families maneuver with each other in the politics of the continent's major cities, and that he has heard the Drakes in the south play a far more direct and material version. (Book 4, Ch3.37 L151)
 - Krshia says Wistram is nationless and a nation unto itself, and has never bowed to any ruler. (Book 1, Ch1.35 L129)
 - The Four Great Companies of Baleros are mercenary Companies that act like nations. (Book 3, Ch1.00D L172-180)
+- The Four Great Companies are the Forgotten Wing Company, the Iron Vanguard, Maelstrom's Howling and the Eyes of Baleros. (Book 6, Ch4.36O L311)
+- Orthenon names the major foreign powers as the Four Companies of Baleros, Wistram, perhaps a coalition of Terandrian kingdoms, the Blighted King and the House of Minos. (Book 2, Ch2.00K L264)
+- Some countries extend adventurer ranks beyond Gold into platinum, adamantium and so on, but parties of that renown are functionally no longer ranked. (Book 1, Ch1.11R L34)
+- Runners fall into three kinds: Street Runners, who stay within one city and take the safest, worst-paid jobs; City Runners, who run between cities within a territory; and Couriers, who cross continents or seas. (Book 1, Ch1.01R L110-114)
+- Garia tells Ryoka that every Courier is at least Level 30 and has levels in other classes as well. (Book 1, Ch1.01R L115)
+- Wistram's Council is made up of the leaders of all its mage factions. (Book 4, ChWistram_Days_Pt.2 L342)
+- Wistram's factions include the Isolationists, who want only strong mages admitted, the Revivalists, who want to open the doors as in centuries past, the Libertarians, who want Wistram to take sides among nations, and the Centrists, who want every mage in the world made part of Wistram and Wistram declared a nation. (Book 4, ChWistram_Days_Pt.1 L354,L358; Book 4, ChWistram_Days_Pt.3 L402,L407,L438)
+- Wistram is famed for neutrality, takes part in wars mainly by withholding services or boycotts, and sends mages to the field in numbers only against common enemies such as the Demons of Rhir or a Goblin King. (Book 4, ChWistram_Days_Pt.6 L4-5)
+- Wistram sits at a central point for ships crossing the ocean, and no army has breached its gates since Archmage Zelkyr's Golems were made. (Book 4, ChWistram_Days_Pt.6 L6)
 
 ## Volume 1 spine: the inn, the Goblins and the Ruins (Ch1.00-1.45)
 - {event} Erin finds the abandoned inn and gains the [Innkeeper] class. (Book 1, Ch1.00 L4-6; Book 1, Ch1.01 L86-89)
@@ -269,3 +304,56 @@
 - {event} Nerrhavia's Fallen and others declare war on Reim, and Ailendamus declares war on the Dawn Concordat. (Book 19, Ch7.47K L1206-1207; Book 19, Ch7.48K L135)
 - {event} The Hundredfriends Courier is the first to reach Talenqual's port with the cure for Yellow Rivers. (Book 19, Ch7.49 L140,L885)
 - {event} Chaldion takes the Raskghar to Pallass for trial, and later comes to Erin's inn to sit and talk with her. (Book 19, Ch7.52 L1399; Book 19, Ch7.53 L1182-1186)
+
+## Side arc: Wistram Days, Ceria and Pisces at the academy (Book 4)
+- {event} Ceria Springwalker, a 58-year-old half-Elf, waits at the docks of South Harbor in Belan on Terandria for passage to Wistram, after waiting over forty years for the day. (Book 4, ChWistram_Days_Pt.1 L3-5)
+- {event} On the crossing Archmage Amerys, one of the King of Destruction's Seven, kills an attacking Sea Serpent with bolts of lightning while laughing. (Book 4, ChWistram_Days_Pt.1 L241-243,L265)
+- {event} At Wistram the new students are received by Cognita, a seven-foot carved Golem. (Book 4, ChWistram_Days_Pt.1 L291)
+- {event} Pisces and Ceria reach a hidden library by swapping two books so that a bookshelf turns intangible. (Book 4, ChWistram_Days_Pt.3 L68-70)
+- {event} In the entrance exam Pisces carries the unconscious Ceria through the combat gauntlet and kills an illusory Troll with his rapier, and examiners talk of accepting him as a [Swordmage] on the spot. (Book 4, ChWistram_Days_Pt.4 L370-377)
+- {event} Fewer than a tenth of that year's hundreds of applicants pass; thirty-four pass, Ceria and Pisces among them. (Book 4, ChWistram_Days_Pt.5 L5,L14)
+- {event} After Pisces raises the dead during a pirate ambush, the Council hears him defend necromancy, and Archmage Feor revokes his scholarship; Pisces gives his silver-belled rapier to Calvaron to pay his fees. (Book 4, ChWistram_Days_Pt.5 L436-440,L505-516,L529-535)
+- {event} Illphres, Jurix, Bastam, Ophelia and Qum plan to challenge Cognita at the end of the year to open the rest of Wistram. (Book 4, ChWistram_Days_Pt.6 L253,L276)
+- {state} Cognita walks out of the challenge undamaged and tells Ceria the five mages failed and are dead. (Book 4, ChWistram_Days_Pt.7 L267-273)
+- {event} Pisces robs the tomb of Archmage Nekhret, the only true [Archmage] buried in Wistram's catacombs, and her curse releases shades that kill nearly sixty people, Calvaron among them. (Book 4, ChWistram_Days_Pt.7 L317-326,L381-385)
+- {event} The Council exiles Pisces on pain of death and expels Ceria, and Cognita, holding Zelkyr's authority, names them both full mages of Wistram as they leave. (Book 4, ChWistram_Days_Pt.7 L422-425,L463-468)
+- {event} Ceria and Pisces part ways after the ship lands. (Book 4, ChWistram_Days_Pt.7 L485-491)
+
+## Side arc: Tom and the Blighted Kingdom (Rhir)
+- {event} Tom, about twenty, is one of around fifty people summoned before the Blighted King, Othius the Fourth, as prophesied heroes; just over twenty are left when the arc opens. (Book 2, Ch1.00C L13-16)
+- The Blighted King summoned them to help build a Fifth Wall, which would nearly double his kingdom's land, and all were summoned with the [Hero] class, which no one in living memory had held. (Book 2, Ch1.00C L97-99)
+- {state} After a Demon raid in which the village boy Wilen dies, Tom reaches [Clown] Level 24 and receives the conditions Horrific Laughter and Lesser Insanity. (Book 2, Ch1.01C L45-49)
+- Tom refuses to fight and serves his group as treasurer, keeping its money and managing potions and food. (Book 6, Ch1.02C L125)
+- {event} During a Demon assault on the palace at Paranfer, Tom's other personality exposes the court [Fool] as the traitor who let the Demons in. (Book 6, Ch1.05C L127-130)
+- {reveal} The dying Fool tells Tom that the court ladies' crimson marks miscarriages that were no curse: ten thousand unborn souls paid for the sixty summoned. (Book 6, Ch1.05C L485-494)
+- {state} Tom levels as both [Clown] and [Hero] as the Fool dies. (Book 6, Ch1.05C L505,L512)
+- {belief} Later the [Chronomancer] Nereshal judges that the ten thousand lives brought about a thousand children from Earth, scattered across the world instead of arriving on Rhir. (Book 18, Ch7.34C L93-97)
+- {event} The Blighted King resolves to use the ritual again at a cost of a hundred thousand lives. (Book 18, Ch7.34C L163)
+- {event} Lord Hayvon tells the summoned Americans that the king will find them a sanctuary away from Rhir, such as a Walled City or a Terandrian nation. (Book 18, Ch7.34C L667-670)
+
+## Side arc: Earthers on Baleros, Geneva Scala and the United Nations company
+- {state} Geneva Scala, an Earth medical student serving with a mercenary company on Baleros, gains the [Doctor] class. (Book 3, Ch1.00D L135-137)
+- {event} Geneva flies a red cross on white cloth over her tent, soldiers copy it to bring her their wounded, and they call her the Last Light. (Book 3, Ch1.01D L372-375,L391)
+- {state} When Sergeant Thriss breaks Geneva's spine with his mace, the Selphid Okasha kills him and enters Geneva's body to move it, a forbidden act. (Book 3, Ch1.01D L417-422,L431-443)
+- {event} On a later battlefield the camp of Geneva and her helpers from Earth is ringed with red-cross signs naming it The Red Cross Company. (Book 5, Ch1.05D L154-156)
+- {event} Niers Astoragon reads a report of a newly declared company named The United Nations. (Book 5, Ch1.06D L491-494)
+- Daly Sullivan captains the Bushrangers, a Silver-rank crossbow team of the company that hunts by stealth. (Book 10, Ch6.04D L650-652)
+- {event} Geneva performs a Caesarian section on the Centaur landlady Miss Hastel, and the foal lives. (Book 10, Ch6.06D L1053-1057)
+- {event} After Okasha tries to take Geneva over, the Selphid Idis, sent by the Selphid leaders called the Minds, takes her place in Geneva's body as helper and protector. (Book 17, Ch7.22D L1199-1204)
+
+## Side arc: Niers Astoragon and his students (Baleros)
+- {event} A chess newsletter from Olesm in Liscor carries the rules of Go, and Niers concludes that the people who know new games are in Liscor. (Book 5, Ch4.25N L352,L363-375)
+- Niers's hide-and-seek game sets his former students hunting the new ones, who may fight back, short of permanent harm. (Book 11, Ch6.21D L591-592)
+- {event} At Daquin, Niers reveals the seeker as his former student Tulm the Mithril, second-in-command of the Iron Vanguard, while some fifty Wistram mages broadcast the game. (Book 11, Ch6.22D L218-221,L286)
+- {event} Umina wins by tunnelling from a communal waste pit to come up inside the circle. (Book 11, Ch6.23D L1324-1326)
+- {reveal} Niers reflects that the game, Tulm and the prizes were all a feint to arrange one meeting. (Book 11, Ch6.24D L646-648)
+- {reveal} Niers tells Wil and Umina he killed Queravia, the King of Destruction's [Strategist], by charging her front and striking her command, and that he still feels guilt for it. (Book 13, ChInterlude_The_Titans_Question L662-668)
+- {event} Umina names Tulm's question as being about Dragons, and Foliana erases Wil's memory of the answer with a scroll of [Erase Memory]. (Book 13, ChInterlude_The_Titans_Question L939,L955-956)
+
+## Side arc: the battle of 5th Wall (Rhir)
+- 5th Wall is a temporary wall thirty feet tall, raised in a month, while the real wall is under construction nearly two miles behind it. (Book 18, Ch7.34C L1305-1312)
+- {event} Bastion-General Zavarial ends an attack of self-dividing serpent titans with a Tier 7 scroll, [Arrow of Winter: Glacius Pillar], which freezes nearly a mile of ground. (Book 18, Ch7.35C L203-206,L213-218)
+- {event} In a later night attack, Zavarial reports a hundred thousand attackers and is killed in an explosion by a half-Elf hidden in the clouds. (Book 18, Ch7.36C L432,L438-445)
+- {event} Demon Giants seed the dug moat with Creler eggs and other larvae from enchanted baskets. (Book 18, Ch7.36C L1144-1147)
+- {event} Lord Hayvon charges Silvenia, the Death of Magic, until she withdraws on the Demon King's order. (Book 18, Ch7.36C L1256-1270)
+- {event} Through Hayvon's [The Pride of the Fallen], Commander Cirille returns to Manus as a ghost and reports the complete annihilation of her division. (Book 18, Ch7.36C L1331,L1353-1357)
