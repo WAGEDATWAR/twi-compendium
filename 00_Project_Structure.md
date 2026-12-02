@@ -38,7 +38,8 @@ No fan wiki is available or used. Where the books conflict, write what the text 
 ```
 TWI_Compendium/
   00_Project_Structure.md   this file
-  TODO_Build_Plan.md        phased plan with gates
+  ROADMAP.md                phased plan with gates (was TODO_Build_Plan.md)
+  TODO.md                   current stage, session-sized tasks
   src/Source_Text/Book_01..19/   Ch_<seq>_<id>.txt  (+ Meta_ files)   NOT in git (copyright)
   src/Source_Text/README.md      generated chapter index
   src/Chapter_Notes/bNN.md       study-pass notes, one block per chapter
