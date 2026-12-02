@@ -36,7 +36,7 @@ Consistency first, so the depth work lands in clean files.
 - [ ] 3.7n Gate 3 check: re-run the 3.7g audit and lint, close or re-own every 3.x deferral
 
 ## Phase 4 Verification
-- [ ] 4.1a Lint upgrade: number-word normaliser (DEF-037); errors for a missing `# Title` or `> Scope` line and for `See:` links to missing files; warnings for pronoun-led and over-45-word bullets. Disposition the 28 current warnings
+- [ ] 4.1a Lint upgrade: errors for a missing `# Title` or `> Scope` line and for `See:` links to missing files; warnings for pronoun-led and over-45-word bullets. (Number words and the 28 warnings done 2026-12-02, D-017; DEF-051 left)
 - [ ] 4.1b `verify_notes.py` checks cross-chapter cites such as "6.31 L860" (DEF-009); `tools/check_all.py` runs split check, verify_notes, lint and the coverage audit as one gate (S-03)
 - [ ] 4.2a Re-read the notes cites flagged unchecked: 7.55E, 4.30, 4.31, 6.12K-6.16, Interlude_B09_1, 4.49 and the "Peace" lines (DEF-007); fix any claim that inherited a bad cite
 - [ ] 4.2b Sample 60 of the 198 FAR warnings in `verify_report.txt`; if more than 5 are wrong cites, check all 198 (DEF-004)

@@ -2,7 +2,7 @@
 > Type: person | Also called: the Stitch Witch; the Spider; the Eater of Threads; the Witch of Calamity; the Witch of Webs; the Temptress; Threadstealer; Great Witch of Terandria; Mistress of Strands | First appears: Ch6.37E
 > See also: Wiskeria, Califor, Nanette, Az'kerash, Ryoka Griffin, Mavika, Hedag, Eloise, Magnolia Reinhart, Perril Chandler
 ## Overview
-- Belavierr is a seven-foot [Witch] with black hair to her waist, a hat wide enough to shade her whole body, and eyes with multiple orange irises ringed in black. (Book 12, Ch6.37E L506,L515)
+- Belavierr is a seven-foot [Witch] with black hair to her waist, a hat wide enough to shade her whole body, and eyes with multiple orange irises ringed in black. (Book 12, Ch6.37E L506,L515,L626)
 - Belavierr rides a huge black stallion and names herself Great Witch of Terandria when seeking sanctuary in Riverfarm. (Book 12, Ch6.37E L530,L560-561)
 - Belavierr is Wiskeria's mother and tips her hat to Wiskeria, calling her daughter. (Book 12, Ch6.37E L619; Book 12, Ch6.40E L152-154)
 - Belavierr is called the Spider, Temptress, the Eater of Threads, the Witch of Calamity and Mistress of Strands. (Book 12, Ch6.46E L351)
