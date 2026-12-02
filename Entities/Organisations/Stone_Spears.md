@@ -1,6 +1,6 @@
 # Stone Spears
 > Type: org | Also called: Stone Spears Tribe | First appears: Book 2, Ch2.23
-> See also: Gnoll tribes, Goblin army
+> See also: Gnoll tribes, Reiss's army
 ## Overview
 - The Stone Spears Tribe was not the largest, wealthiest or most powerful Gnoll tribe in southern Izril, and occupied the northernmost lands below the Blood Fields, roaming the rocky slopes. (Book 2, Ch2.23 L2)
 - The tribe lived and even prospered by prospecting for gemstones and valuable minerals in caves and on the slopes of the Grisrith range, which the Gnolls revere. (Book 2, Ch2.23 L3-4)

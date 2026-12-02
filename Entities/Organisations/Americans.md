@@ -1,8 +1,6 @@
 # Americans
-> Type: group | Also called: summoned group; the Americans | First appears: Book 2, Ch1.00C
-> See also: Chat, BlackMage, Tom, Gravetender's Fist
-## Overview
-- This entry covers two separate bodies of people from Earth that the books call Americans: the group summoned to Rhir and the mostly-American Earth people serving in Gravetender's Fist. (Book 2, Ch1.00C L13; Book 5, Ch1.03D L124,L376)
+> Type: group | Also called: summoned group; the Americans; America Group | First appears: Book 2, ChInterlude_The_Call
+> See also: Chat, BlackMage, Tom, Rhir, Blighted Kingdom. The Americans in Gravetender's Fist (Baleros) are a different group: see Gravetender's Fist
 ## The summoned group in Rhir
 - The narrator says that around fifty people his age, about twenty, appeared in this world through a summoning spell in front of an old man on a throne, and everyone screamed that they were the "prophesied heroes". (Book 2, Ch1.00C L13)
 - {state} Just over twenty of them are left, and instead of being the heroes of the Blighted Lands they are disgraces sent to garrison a village on the outskirts, barely acknowledged by the throne or the people. (Book 2, Ch1.00C L14)
@@ -13,9 +11,9 @@
 - The group has few electronics: Emily keeps a laptop that belonged to Reyanne, who died, Eddy has an Android phone, and Richard carries an iPhone. (Book 6, Ch1.03C L125-130)
 - They did not realize at first that they could [Repair] their electronics, and now they share them, except that Emily keeps the laptop. (Book 6, Ch1.03C L128)
 - Richard says he wants to talk to the others again but has not had another call from [BlackMage] and has no idea how to call him back. (Book 6, Ch1.03C L131)
-## Americans in Gravetender's Fist
-- Most of the people from Ken's world in Gravetender's Fist are American, Australian and European, and the Americans are the largest group. (Book 5, Ch1.03D L124; Book 5, Ch1.02D L283)
-- {belief} Luan tells Aiko that the Americans say the job is bad and want to abandon the company, desert, head back to a city and sell their swords and armor. (Book 5, Ch1.03D L376)
-- {event} Johanas and seven other Americans are caught sneaking through the forest and are made to kneel before a Dullahan with an axe in front of the two armies. (Book 5, Ch1.04D L261-264)
-- {state} The eight kneeling Americans are executed, and Ken sees headless bodies and a red axe being wiped clean by a Dullahan. (Book 5, Ch1.04D L274-275)
-- Ken realizes in that moment that he can never go back. (Book 5, Ch1.04D L277)
+## The America Group call
+- {event} Posting in the chat as America Group, a speaker said they were a Level 26 [Knight] with companions including an [Assassin], [Pyromancer], [Beast Tamer], [Tactician], [Fist Fighter] and one [Clown]. (Book 2, ChInterlude_The_Call L63)
+- The America Group said their summoning spell blessed them: all gained the [Hero] class on being summoned, and none had progressed it past Level 1 that they knew of, which seemed to make them level up faster. (Book 2, ChInterlude_The_Call L72)
+- The America Group said their group was in Karaz, a city on the Blighted Continent, where there were extremely dangerous monsters. (Book 2, ChInterlude_The_Call L152,L164)
+- The America Group said they were a group of Americans from all over the continent. (Book 2, ChInterlude_The_Call L121)
+- {reveal} The America Group speaker matches Richard, the summoned group's leader: both are a Level 26 [Knight] in a group whose [Hero] class has never levelled, and Richard later waits for another call from [BlackMage]. (Book 2, ChInterlude_The_Call L63,L72; Book 2, Ch1.00C L19,L201; Book 6, Ch1.03C L131)

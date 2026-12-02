@@ -1,5 +1,5 @@
 # Golden Triangle
-> Type: place | Also called: | First appears: Book 17, Ch7.19
+> Type: concept | Also called: the scheme; pyramid scheme | First appears: Book 17, Ch7.19
 > See also: Pallass, Montressa, Wistram
 ## Overview
 - Montressa says Wistram wants her and Beza to investigate the Golden Triangle in Pallass on orders from Naili. (Book 17, Ch7.19 L181-183)

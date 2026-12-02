@@ -1,6 +1,6 @@
 # Flooded Waters tribe
 > Type: org | Also called: Rags's tribe; Rags's Goblins | First appears: Book 2, Ch2.00G
-> See also: Rags, Redfang Tribe, Rags's lieutenants, Goblin army
+> See also: Rags, Redfang Tribe, Rags's lieutenants, Reiss's army
 ## Overview
 - When Erin told Rags and her tribe they were going to help, Rags's posse backed away from her and the area emptied as the Goblins ran away. (Book 2, Ch2.03 L265-268)
 - Rags's tribe has a group of Goblins with classes [Tinkerer], [Builder], [Hammerer], [Armorer] and [Scavenger], over two thirds of them without weapons, who are unique to her tribe. (Book 8, Ch5.31G L171-172)

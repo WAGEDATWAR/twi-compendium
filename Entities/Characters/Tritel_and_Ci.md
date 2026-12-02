@@ -1,7 +1,11 @@
 # Tritel and Ci
-> Type: person | Also called: the Moonlight Rider; Tritel (the Courier); Ci (his silver mare) | First appears: Book 17, Ch7.24
+> Type: person | Also called: the Moonlight Rider; Tritel (the Courier); Ci (his silver mare) | First appears: Book 16, Ch7.18M
 > See also: Erin Solstice, Geneva, Seve-Alrelious, Salamani, Yellow Rivers cure, Solstice Booth
 ## Overview
+- Ci is a white mare of some exquisite Terandrian breed who stands at a bar and drinks alcohol out of a bowl. (Book 16, Ch7.18M L504-506)
+- Tritel is a short man and one of the mounted Couriers, and he and Ci are a pair. (Book 16, Ch7.18M L507)
+- Tritel is called the Moonlight Rider and Ci the Silver Mare of Izril. (Book 16, Ch7.18M L594-595)
+- {event} In a race with Hawk and Salamani, Tritel rides Ci with a crossbow in hand, and the pair storm ahead of the runners, Ci's silver mane and tail flashing. (Book 16, Ch7.18M L594,L600-601)
 - Tritel is a Courier known as the Moonlight Rider, a short man who looks more like a horse jockey and is confident and grinning. (Book 18, Ch7.32D L950-951)
 - Ci is Tritel's beautiful silver mare, whom he insists goes everywhere with him, and who is perfectly behaved in the inn. (Book 18, Ch7.32D L950,L955)
 - Tyrion Veltras tells Ullim to hire the Moonlight Rider, Tritel, as a Courier if needed to fetch gelato ingredients. (Book 17, Ch7.24 L447-454)

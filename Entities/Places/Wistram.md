@@ -43,3 +43,8 @@
 - Wistram apologises for broadcasting scenes of dead children and blood, and says it will need policies such as delays. (Book 16, Ch7.11 L4)
 - {event} Archmages Feor, Nailihuaile and Viltach expose the Golden Triangle as a fraudulent scheme in a broadcast as the scheme collapses and investors lose hundreds of thousands of gold. (Book 18, Ch7.29B L1158-1167)
 - New students arriving later include Flynn Patel, two apparent Earthers from Baleros, Terandrian nobles with a crying child, a Gorgon, Oldblood Drakes, Stitchfolk and a swordsman. (Book 19, ChInterlude_Experiments_in_Golems L654-685)
+## The Council
+- A student relays that the Council, made up of the leaders of all the mage factions in Wistram, scolded the mage in charge of a class and told them to start teaching right away. (Book 4, ChWistram_Days_Pt.2 L342)
+- Pisces argues his case for necromancy before the Council, and mages around the room shout furiously against him. (Book 4, ChWistram_Days_Pt.5 L508-512)
+- {state} After a debate in which the opinion swings against Pisces, Archmage Feor announces that necromancy is not taught in Wistram and that the Council revokes Pisces's scholarship, so that he must pay the full dues or leave. (Book 4, ChWistram_Days_Pt.5 L514-516)
+- {state} Pisces offers his silver-belled rapier to Calvaron to be sold to cover the academy's fees, and Calvaron says it should be enough. (Book 4, ChWistram_Days_Pt.5 L529-534)

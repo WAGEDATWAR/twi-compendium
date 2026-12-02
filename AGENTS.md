@@ -24,6 +24,7 @@ Project: **The Wandering Inn Compendium**, a cited, spoiler-cuttable reference f
 - `python -I src/tools/test_lint_entities.py`: unit tests for the lint warning rules (D-017); end-to-end cases skip without `Source_Text`.
 - `python -I src/tools/show_claims.py <file> [lo [hi]]`: claims beside their cited text (for verification). `apply_verification.py [--dry] [tag ...]` applies decisions from `tools/cache/verify/*.tsv`.
 - `python -I src/tools/merge_entity_files.py [--dry]`: merge duplicate entity files per `ledgers/merges_3_7a.tsv` (D-027); `check_merges.py [REF]` then proves no cite was lost.
+- `python -I src/tools/check_cites_kept.py [REF]`: after any split, merge or move, proves every line cited at REF (default origin/main) is still cited somewhere (D-028).
 - `python -I src/tools/make_foundation_work.py`: seed packets for foundation files (cache, gitignored).
 - Source text: clone `WAGEDATWAR/twi-source` and copy `Book_*` into `src/Source_Text/` (gitignored, D-001).
 
