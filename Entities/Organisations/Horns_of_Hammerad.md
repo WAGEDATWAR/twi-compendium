@@ -1,6 +1,6 @@
 # Horns of Hammerad
 > Type: org | Also called: Horns; the Horns | First appears: Book 1, Ch1.00H
-> See also: Adventurer's Guild, Griffon Hunt, Liscor Adventurer's Guild
+> See also: Adventurer's Guild, Griffon Hunt, Liscor Adventurer's Guild, Ceria Springwalker, Pisces, Yvlon Byres, Ksmvr, Halfseekers
 ## Overview
 - The Horns of Hammerad were formed two years before the Liscor expedition; Ceria, Gerial, Calruz, Sostrom and Hunt are five members who had worked up through the ranks for years and would never quit. (Book 1, Ch1.00H L11)
 - All ten members of the Horns of Hammerad were sitting in the room together in one early scene, with Calruz and Gerial discussing the plan. (Book 1, Ch1.00H L4)
@@ -10,6 +10,8 @@
 - Gerial said the Horns specialise in monster slaying as a close-combat group, closing in to smash the enemy while their mages provide backup. (Book 1, Ch1.00H L204)
 - Gerial described the Horns' code as not breaking promises and not retreating, and repaying everything taken in advance if a job is abandoned; he murmured "Death before dishonor." (Book 1, Ch1.00H L221-223)
 - Gerial said the Horns were a Silver-rank team and not the only one in the north, and that coastal cities had Gold-rank teams they could hardly compare with. (Book 1, Ch1.00H L201)
+- Ceria is Captain of the Horns of Hammerad, elected in an instant, after the team's earlier leader Calruz. (Book 3, Ch3.08H L239)
+- Ceria Springwalker introduces herself in Invrisil as Captain of the Horns of Hammerad, a Gold-rank team. (Book 17, Ch7.20 L690,L809)
 ## Original party
 - {event} A week before meeting Ryoka in an inn, the Horns were pinned down by a Lich at the Ruins; Ryoka ran past it and dropped off potions in the middle of the battlefield, drawing its fire, and the Horns killed the Lich and recovered many artifacts. (Book 1, Ch1.04R L133-139)
 - Ceria wears a set of dark blue robes with golden sigils that she owes to that delivery, and liquid runs off the cloth. (Book 1, Ch1.04R L133-135)
@@ -21,6 +23,8 @@
 - The Horns said they needed a place to stay because every tavern, inn and home in Liscor was full of adventurers. (Book 1, Ch1.36 L393)
 - The Horns paid in advance, and handsomely, for their first night at Erin's inn. (Book 1, Ch1.37 L205)
 - Before the dungeon descent Ceria handed out rations, water, four healing and four mana potions each, and explained that too many healing potions make the body quit. (Book 1, Ch1.41 L478-482)
+## Former members
+- {state} Ceria pictures the earlier Horns of Hammerad, Gerial, Calruz, Sostrom, Hunt and Marian, marching beside the present team in a parade. (Book 3, Ch3.08H L386-388)
 ## Reformation
 - {state} After the others died, Ceria, Yvlon, Pisces and Ksmvr joined hands at Erin's inn, and Ceria declared that the Horns of Hammerad live again. (Book 2, Ch2.27 L421-437)
 - Ceria said she was in the Horns for years and had formed it with Gerial and Calruz, that they were dead, and that all fought to the end except one who ran because her friends sacrificed themselves for her. (Book 2, Ch2.27 L421-423)
@@ -34,6 +38,10 @@
 - The Adventurer's Guild's ten percent cut of their spoils left the Horns broke again. (Book 3, Ch3.24 L44-46)
 - Ceria, Pisces, Yvlon and Ksmvr guarded Termin's wagon, drawn by the horses Erma and Fox, and Ceria told Gold-rank teams they were a Silver-rank team. (Book 4, Ch3.30 L82,L93; Book 4, Ch3.33 L170)
 - Yvlon told the Horns that she used to get sweets at the winter solstice growing up. (Book 4, Ch3.39 L375)
+## Treasure and the Liscor dead
+- The Horns hold a magically sealed letter of accreditation that lets them draw coin from the Merchant's Guild. (Book 3, Ch3.09 L274)
+- {event} After clearing the dungeon, the Horns plan to give shares of their treasure to the families of those who died in Liscor, as far as the relationships can be confirmed. (Book 3, Ch3.09 L349-352)
+- The Horns pulled in nearly a hundred pounds of gold and gems, and forty gold coins are waiting for Erin. (Book 3, Ch3.09 L340,L347)
 ## Silver rank at Liscor
 - Newly equipped with items from a haul, the Horns of Hammerad approached the next tier of adventuring, and Ulrien suggested the Guild might recertify them as Gold-rank. (Book 5, Ch4.10 L365,L369-373)
 - {event} Ceria, Pisces, Yvlon and Ksmvr agreed to take contracts in Esthelm, which Yvlon said was close by and likely short of adventurers. (Book 5, Ch4.24 L470-474)
@@ -63,3 +71,11 @@
 - {event} The Horns arrived at Invrisil with a magic door on a wagon, and then burned the wagon for firewood, since the door would not open unless Erin set its stone. (Book 17, Ch7.19 L929-955; Book 17, Ch7.20 L9-10,L59)
 - Ksmvr hung tripwire bells around the Horns' camp on the road north. (Book 17, Ch7.20 L129)
 - {event} Gold-rank Ceria, Pisces, Yvlon and Ksmvr joined a Face-Eater Moth raid in a chariot drawn by undead horses. (Book 18, Ch7.37 L792-795)
+## Later events
+- Erin trusts the Halfseekers, the Horns of Hammerad and Griffon Hunt with news of the enchanted axe, and calls them up to a third-floor room to see it. (Book 9, Ch5.49 L442)
+- {event} After a quarrel, Pisces and the other Horns apologise and pledge to stay together; Ceria, Yvlon and Pisces stack their hands and Ksmvr joins. (Book 13, Ch6.59 L1041-1055)
+- On the road crew, the Horns travel in a chariot of bone and ice pulled by two undead horses. (Book 14, Ch6.64 L734-735)
+- Ceria says Hissle can ride along with the Horns in the chariot, and Reikhle accepts that they cover a mounted team's share of the work. (Book 14, Ch6.64 L759,L774-775)
+- {event} In the Gold-rank bar in Invrisil, Captain Todi of Todi's Elites tells Ceria and Pisces to fetch their teammates and buy everyone a round. (Book 17, Ch7.20 L687-702)
+- {event} Pisces mocks Todi's seniority, and the room goes quiet. (Book 17, Ch7.20 L742-748)
+- {event} Elia Arcsinger, a half-Elf Captain with a silver bow and a Named Adventurer, invites Ceria and Pisces to her table and introduces herself as Captain of Arcsinger's Bows. (Book 17, Ch7.20 L808-811)

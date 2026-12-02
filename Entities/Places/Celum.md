@@ -5,6 +5,7 @@
 - Celum is a Human city with many inns, one of which Ryoka sits in. (Book 1, Ch1.04R L29)
 - Celum's walls are low, only about twenty feet tall, and a steady flow of traffic passes its gates, with everyone Erin sees being Human and fair-skinned. (Book 2, Ch2.37 L89,L172)
 - In Human settlements, high-level people become mercenaries or adventurers rather than [Guardsmen], so the gate guards lack the competence and pay of Drake guards. (Book 2, Ch2.37 L83)
+- A guardsman at Celum's gate charges Erin an import tax of four silver for each jar of honey and seven for the jar of live bees, after weighing the jars at a stand in the gatehouse. (Book 2, Ch2.37 L128-136)
 ## Distance from Liscor
 - A guard says Liscor is over forty miles south of Celum. (Book 2, Ch2.37 L101)
 - A friend tells Erin soon after that it is over a hundred miles from Celum to Liscor, which Toren covered in one day. (Book 2, Ch2.40 L138-140)

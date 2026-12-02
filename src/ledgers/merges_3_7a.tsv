@@ -1,0 +1,34 @@
+mode	home	donors	section	before
+entity	Entities/Characters/Reiss.md	Entities/Characters/Goblin_Lord.md		
+entity	Entities/Characters/Flos.md	Entities/Characters/The_King.md		
+entity	Entities/Characters/Feor.md	Entities/Characters/Archmage_Feor.md		
+entity	Entities/Characters/Perorn_Sadiluc.md	Entities/Characters/Perorn_Sadiluc_Fleethoof.md		
+entity	Entities/Characters/Xrn.md	Entities/Characters/Xrn_the_Small_Queen.md		
+entity	Entities/Organisations/Reiss_s_army.md	Entities/Organisations/Goblin_Lord_s_army.md,Entities/Organisations/Reiss_army.md		
+entity	Entities/Organisations/Reiss_s_lieutenants.md	Entities/Organisations/Goblin_Lord_s_lieutenants.md		
+entity	Entities/Organisations/Redfang_Tribe.md	Entities/Organisations/Red_Fang_Tribe.md		
+entity	Entities/Organisations/Redfang_Warriors.md	Entities/Organisations/Redfangs.md,Entities/Organisations/Redfang_Hobs.md,Entities/Species/Hobs.md		
+entity	Entities/Organisations/Flooded_Waters_tribe.md	Entities/Organisations/Rags_s_tribe.md		
+entity	Entities/Organisations/Horns_of_Hammerad.md	Entities/Organisations/Horns.md		
+entity	Entities/Organisations/Players_of_Celum.md	Entities/Organisations/Players.md		
+entity	Entities/Organisations/Liscor_4th_Company.md	Entities/Organisations/4th_Company.md		
+entity	Entities/Organisations/Brothers_of_Serendipitous_Meetings.md	Entities/Organisations/Brotherhood_Of_Serendipitous_Meetings.md		
+entity	Entities/Organisations/Liscor_Watch.md	Entities/Organisations/Liscor_guards.md		
+entity	Entities/Organisations/Council_of_Liscor.md	Entities/Organisations/Liscor_Council.md		
+entity	Entities/Organisations/Celum_Adventurer_s_Guild.md	Entities/Organisations/Celum_adventurers.md		
+entity	Entities/Places/Ruins_of_Albez.md	Entities/Places/Albez.md		
+entity	Entities/Places/Dwarfhalls_Rest.md	Entities/Places/Goblin_stronghold.md		
+entity	Entities/Places/Market_Street.md	Entities/Places/Liscor_market.md		
+entity	Entities/Items/Magic_door.md	Entities/Items/Door.md,Entities/Items/Pallass_door.md		
+entity	Entities/Concepts/Aberrations.md	Entities/Concepts/Aberration.md		
+entity	Entities/Concepts/Yellow_Rivers.md	Entities/Concepts/Yellow_Rivers_disease.md		
+fold	07_Creatures_and_Monsters.md	Entities/Creatures/Gargoyle.md	Gargoyles	
+fold	07_Creatures_and_Monsters.md	Entities/Creatures/Rock_crab.md	Rock Crabs	
+fold	07_Creatures_and_Monsters.md	Entities/Creatures/Mossbear.md	Mossbears	Wild Boars and Wolves
+fold	07_Creatures_and_Monsters.md	Entities/Creatures/Manticore.md	Manticores	Griffins
+fold	05_Species_Core.md	Entities/Creatures/Hobgoblin.md	Goblins: Hobs, names and the Redfang Tribe (Books 2-19)	
+fold	05_Species_Core.md	Entities/Creatures/Listeners.md	Antinium: Aberrations, the Free Hive and the Hivelands (Books 2-19)	
+fold	05_Species_Core.md	Entities/Species/Awakened_Raskghar.md	Raskghar: the awakening ritual and the surrender (Books 8-19)	
+fold	06_Species_Other.md	Entities/Creatures/Selphid.md	Selphids	
+fold	06_Species_Other.md	Entities/Creatures/Demon_soldier.md	Demons	
+fold	06_Species_Other.md	Entities/Species/Gorgon.md	Lizardfolk, Nagas, Lamia and Gorgons	

@@ -1,6 +1,6 @@
 # Xrn
 > Type: person | Also called: the Small Queen; Azure; Aunt; Xrn of the Centenium | First appears: Book 3, Ch3.23L
-> See also: Klbkch, Wrymvr, Pawn, Galuc, Antinium, Centenium
+> See also: Klbkch, Wrymvr, Pawn, Galuc, Antinium, Centenium, Free Queen, Grand Queen, Prognugators
 ## Overview
 - Xrn is an azure-carapaced Antinium with swirling multicolored eyes, a slim body and only two arms, who stands out from every other Antinium in Liscor's Hive. (Book 5, Ch4.07 L13; Book 3, Ch3.23L L418)
 - Xrn is the Prognugator of the Grand Queen of the Antinium, known by her enemies as the Small Queen. (Book 5, Ch4.07 L14)
@@ -40,6 +40,13 @@
 ## Book 9 to Book 11
 - {event} Xrn proposes that the Antinium shelter Liscor's people in the Hives and then claim the city as heroes. (Book 9, Ch5.54 L692-695)
 - {belief} Someone reports that Xrn says the storms were more than winter storms and came from Wistram's mages. (Book 11, Ch6.29 L840)
+- Xrn, the Small Queen, stands on an earth platform and addresses fourteen Prognugators and one Revalantor from three Hives: the Flying, Silent and Armored Antinium. (Book 9, Ch5.60 L387)
+- Xrn tells them to kill only Goblins and Humans and not Drakes unless ordered, and says that she, the Free Queen and Klbkch will lead in battle, with their commands superseding those of the other Queens. (Book 9, Ch5.60 L386)
+- Xrn's eyes shine with several colours, red for battle excitement, blue for anticipation, and bright yellow and white for hope. (Book 9, Ch5.60 L389)
+- Workers from all three Hives dig a vast tunnel north to Liscor, so that an army will be there to take back the city from the Humans when Liscor falls and its people retreat into the Free Antinium's Hive. (Book 9, Ch5.60 L392-394)
+## Book 15
+- Xrn is azure blue, and the last of the three Centenium of Izril, with eyes of dancing pink, yellow and a hint of orange mischief. (Book 15, ChInterlude_Queens_and_Dragons L30)
+- Xrn tells the Grand Queen that the Free Queen must explain an incident to the Liscorian government, and the Free Queen is grateful for Xrn's lie. (Book 15, ChInterlude_Queens_and_Dragons L31-35)
 ## Books 16 to 19
 - {event} Xrn arrives and strikes Klbkch down with a prismatic ray, telling him he is lost. (Book 16, Ch7.16L L1191-1194)
 - {event} Xrn steps into The Wandering Inn, bringing silence. (Book 16, Ch7.17S L992-995)

@@ -1,8 +1,8 @@
 # Flos
-> Type: person | Also called: Flos Reimarch; King Flos Reimarch; King of Destruction; Flos of Reim; King of Reim; King Reimarch | First appears: Ch1.07R
-> See also: Orthenon, Gazi, Mars, Trey Atwood, Teres Atwood, Reim, Quarass of Germina, Raelt, Fetohep
+> Type: person | Also called: Flos Reimarch; King Flos Reimarch; King of Destruction; Flos of Reim; King of Reim; King Reimarch; the King | First appears: Ch1.07R
+> See also: Orthenon, Gazi, Mars, Trey Atwood, Teres Atwood, Reim, Quarass of Germina, Raelt, Fetohep, Free Queen
 ## Overview
-- The King of Destruction is a warlord whom Ryoka reads about as having conquered a whole continent before his empire suddenly collapsed; the books she read did not say why, and he was neither killed nor apparently harmed. (Book 1, Ch1.07R L307)
+- The King of Destruction is a warlord whom Ryoka reads about as having conquered a whole continent and been sweeping through the next when his empire suddenly collapsed; the books she read did not say why, and he was neither killed nor apparently harmed. (Book 1, Ch1.07R L307)
 - {belief} Ryoka's book says the King of Destruction abandoned his dreams of world conquest and now sits in his crumbling kingdom while other countries pick apart his empire: "The King of Destruction sleeps." (Book 1, Ch1.07R L307)
 - Pisces tells Ryoka that Flos was a king once poised to rule nearly half of the civilized world, who abandoned his kingdom and, he says, has slumbered for ten years in his decaying capital. (Book 2, Ch2.05 L343)
 - Pisces tells Ryoka that the Wistram mages feared him even inactive: a gathering of the greatest living mages listed him as the eighth likeliest disaster to destroy civilization, with a 30% chance that he conquers the world, depending on factors. (Book 2, Ch2.05 L347-371)
@@ -10,6 +10,17 @@
 - Flos is entirely Human, with red-gold hair, a strong nose and a grin, and is a huge man of muscle without fat, apparently over forty but looking in his prime. (Book 7, ChInterlude_Flos L16,L75)
 - Flos is one of the highest-levelled [Kings] in the world, perhaps the highest; his true level is a closely guarded secret and his Skills are all geared to war, making his kingdom prosperous in strife and impoverished otherwise. (Book 7, ChInterlude_Flos L117)
 - Flos likes simple food and eats Yellats stew, a poor man's staple of Chandrar that he grew up enjoying; his servants object to it. (Book 7, ChInterlude_Flos L119-124)
+## Description (Book 1 Interlude)
+- In the Interlude, the King is an older man in his forties, with red-gold hair beginning to streak with grey, a muscled physique and emerald eyes. (Book 1, ChInterlude_King_Edition L6,L10)
+- The King sits in a smaller chair across from the empty golden throne in a cracked, decaying throne room, wearing worn, finely woven gold-embroidered robes over chainmail. (Book 1, ChInterlude_King_Edition L5,L8-9,L11)
+- The King tells two young strangers from another world that he knows they are telling the truth, not just because of a Skill. (Book 1, ChInterlude_King_Edition L17)
+## The return (Book 1 Interlude)
+- The King describes his empire as once packed with people of every nation, with goods from afar and armies marching, until he abandoned his dreams of conquest and let the nation he had built collapse. (Book 1, ChInterlude_King_Edition L33-35)
+- The King's city below his balcony is crumbling, its people malnourished and its food rotten. (Book 1, ChInterlude_King_Edition L34)
+- {event} Moved by the twins' news of a greater world, the King takes up his throne, tells his steward Orthenon that he has returned, and calls his kingdom to wake. (Book 1, ChInterlude_King_Edition L65,L83-87)
+- Orthenon reports that the kingdom is failing: the treasury is empty, crops have failed, armories are rusted, nearly every decent soldier has fled and foreign armies hold the vassals' lands. (Book 1, ChInterlude_King_Edition L75,L81)
+- {event} The King orders his vassals to dispose of the foreign forces within two days and rejoin him with warriors and youths of worth. (Book 1, ChInterlude_King_Edition L83)
+- {event} The King names the twins his personal attendants and bodyguards. (Book 1, ChInterlude_King_Edition L101)
 ## The awakening (Books 1-5)
 - {event} In the Interlude of Book 1, a King awakens a ruined city and its countryside with a roar and the shout that the King of Destruction, Flos, has returned. (Book 1, ChInterlude_King_Edition L107-111)
 - {event} Speaking through a stolen chat account, Flos tells Wistram's mages and a thief that he sleeps no longer, that he has returned, and that he will break their towers and unmask those who hide. (Book 2, ChInterlude_The_Call L361-367)

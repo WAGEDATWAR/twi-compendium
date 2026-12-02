@@ -18,7 +18,7 @@ places_01	wandering inn	The Wandering Inn	place	58	Entities/Places/The_Wandering
 places_01	stream	Stream	place	2	Entities/Places/Stream.md
 places_01	kitchen	The kitchen	place	5	Entities/Places/The_kitchen.md
 places_01	liscor	Liscor	place	48	Entities/Places/Liscor.md
-places_01	liscor market	Liscor market	place	2	Entities/Places/Liscor_market.md
+places_01	liscor market	Liscor market	place	2	Entities/Places/Market_Street.md
 places_01	celum	Celum	place	19	Entities/Places/Celum.md
 places_01	high passes	High Passes	place	7	Entities/Places/High_Passes.md
 places_01	liscor bathhouse	Liscor bathhouses	place	2	Entities/Places/Liscor_bathhouses.md
@@ -39,9 +39,9 @@ places_02	liscor dungeon	Liscor dungeon	place	6	Entities/Places/Liscor_dungeon.m
 places_02	frenzied hare	Frenzied Hare	place	4	Entities/Places/Frenzied_Hare.md
 places_02	riverfarm	Riverfarm	place	32	Entities/Places/Riverfarm.md
 places_02	baleros	Baleros	place	2	Entities/Places/Baleros.md
-places_02	albez	Albez	place	2	Entities/Places/Albez.md
+places_02	albez	Albez	place	2	Entities/Places/Ruins_of_Albez.md
 places_02	reinhart manor	Reinhart manor	place	2	Entities/Places/Reinhart_manor.md
-places_02	tremborag city	Goblin stronghold	place	3	Entities/Places/Goblin_stronghold.md
+places_02	tremborag city	Goblin stronghold	place	3	Entities/Places/Dwarfhalls_Rest.md
 places_02	invrisil	Invrisil	place	6	Entities/Places/Invrisil.md
 places_02	rhir	Rhir	place	10	Entities/Places/Rhir.md
 places_02	reim	Reim	place	9	Entities/Places/Reim.md
@@ -96,9 +96,9 @@ orgs_01	adventurers	Adventurers	org	14	Entities/Organisations/Adventurers.md
 orgs_01	five families	Five Families	org	4	Entities/Organisations/Five_Families.md
 orgs_01	liscor adventurer guild	Liscor Adventurer's Guild	org	3	Entities/Organisations/Liscor_Adventurer_s_Guild.md
 orgs_01	america group	America Group	org	3	Entities/Organisations/America_Group.md
-orgs_01	rags tribe	Rags's tribe	org	2	Entities/Organisations/Rags_s_tribe.md
+orgs_01	rags tribe	Rags's tribe	org	2	Entities/Organisations/Flooded_Waters_tribe.md
 orgs_01	rags tribe, per lady rie	Flooded Waters tribe	org	15	Entities/Organisations/Flooded_Waters_tribe.md
-orgs_01	red fang tribe	Red Fang Tribe	org	7	Entities/Organisations/Red_Fang_Tribe.md
+orgs_01	red fang tribe	Red Fang Tribe	org	7	Entities/Organisations/Redfang_Tribe.md
 orgs_01	free antinium	Free Antinium	org	5	Entities/Organisations/Free_Antinium.md
 orgs_01	empire of sands	Empire of Sands	org	2	Entities/Organisations/Empire_of_Sands.md
 orgs_01	griffin hunt (pun on griffons that hunt griffins)	Griffon Hunt	org	29	Entities/Organisations/Griffon_Hunt.md
@@ -109,13 +109,13 @@ orgs_01	gnoll tribes	Gnoll tribes	org	4	Entities/Organisations/Gnoll_tribes.md
 orgs_01	walled cities	Walled Cities	org	6	Entities/Organisations/Walled_Cities.md
 orgs_01	celum watch	Celum Watch	org	4	Entities/Organisations/Celum_Watch.md
 orgs_01	celum adventurer guild	Celum Adventurer's Guild	org	2	Entities/Organisations/Celum_Adventurer_s_Guild.md
-orgs_01	celum adventurers	Celum adventurers	org	2	Entities/Organisations/Celum_adventurers.md
+orgs_01	celum adventurers	Celum adventurers	org	2	Entities/Organisations/Celum_Adventurer_s_Guild.md
 orgs_01	magehammer company	Magehammer Company	org	2	Entities/Organisations/Magehammer_Company.md
 orgs_02	raverian fighters	Raverian Fighters	org	5	Entities/Organisations/Raverian_Fighters.md
-orgs_02	horns	Horns	org	7	Entities/Organisations/Horns.md
+orgs_02	horns	Horns	org	7	Entities/Organisations/Horns_of_Hammerad.md
 orgs_02	redfang tribe	Redfang Tribe	org	9	Entities/Organisations/Redfang_Tribe.md
 orgs_02	redfang warriors	Redfang Warriors	org	44	Entities/Organisations/Redfang_Warriors.md
-orgs_02	goblin lord army	Goblin Lord's army	org	4	Entities/Organisations/Goblin_Lord_s_army.md
+orgs_02	goblin lord army	Goblin Lord's army	org	4	Entities/Organisations/Reiss_s_army.md
 orgs_02	silver swords	Silver Swords	org	11	Entities/Organisations/Silver_Swords.md
 orgs_02	halfseekers	Halfseekers	org	26	Entities/Organisations/Halfseekers.md
 orgs_02	rustangmarder	Rustängmarder	org	2	Entities/Organisations/Rustangmarder.md
@@ -124,19 +124,19 @@ orgs_02	vuliel drae	Vuliel Drae	org	11	Entities/Organisations/Vuliel_Drae.md
 orgs_02	gravetender fist	Gravetender's Fist	org	5	Entities/Organisations/Gravetender_s_Fist.md
 orgs_02	united nations company	United Nations company	org	8	Entities/Organisations/United_Nations_company.md
 orgs_02	windrest villagers	Windrest villagers	org	2	Entities/Organisations/Windrest_villagers.md
-orgs_02	liscor council	Liscor Council	org	6	Entities/Organisations/Liscor_Council.md
+orgs_02	liscor council	Liscor Council	org	6	Entities/Organisations/Council_of_Liscor.md
 orgs_02	gold-rank adventurers	Gold-rank adventurers	org	4	Entities/Organisations/Gold_rank_adventurers.md
-orgs_02	redfang hobs	Redfang Hobs	org	5	Entities/Organisations/Redfang_Hobs.md
+orgs_02	redfang hobs	Redfang Hobs	org	5	Entities/Organisations/Redfang_Warriors.md
 orgs_02	house walchais	House Walchaís	org	2	Entities/Organisations/House_Walchais.md
 orgs_02	rose knights	Rose Knights	org	6	Entities/Organisations/Rose_Knights.md
 orgs_02	chosen	Az'kerash's Chosen	org	2	Entities/Organisations/Az_kerash_s_Chosen.md
-orgs_02	redfangs	Redfangs	org	2	Entities/Organisations/Redfangs.md
+orgs_02	redfangs	Redfangs	org	2	Entities/Organisations/Redfang_Warriors.md
 orgs_02	actors rehearsing macbeth	Players of Celum	org	22	Entities/Organisations/Players_of_Celum.md
 orgs_02	unseen empire	Unseen Empire	org	3	Entities/Organisations/Unseen_Empire.md
 orgs_02	liscor 4th company	Liscor 4th Company	org	2	Entities/Organisations/Liscor_4th_Company.md
 orgs_02	painted soldiers	Painted Soldiers	org	5	Entities/Organisations/Painted_Soldiers.md
 orgs_02	high command	High Command	org	2	Entities/Organisations/High_Command.md
-orgs_02	skywalker company	4th Company	org	2	Entities/Organisations/4th_Company.md
+orgs_02	skywalker company	4th Company	org	2	Entities/Organisations/Liscor_4th_Company.md
 orgs_02	zel relatives	Zel's relatives	org	4	Entities/Organisations/Zel_s_relatives.md
 orgs_02	kidnappers	Kidnappers	org	2	Entities/Organisations/Kidnappers.md
 orgs_02	gemhammer	Gemhammer	org	5	Entities/Organisations/Gemhammer.md
@@ -144,9 +144,9 @@ orgs_02	reiss army	Reiss's army	org	2	Entities/Organisations/Reiss_s_army.md
 orgs_02	pride of kelia	Pride Of Kelia	org	2	Entities/Organisations/Pride_Of_Kelia.md
 orgs_02	bevussa team	Wings of Pallass	org	6	Entities/Organisations/Wings_of_Pallass.md
 orgs_02	flamewardens	Flamewardens	org	5	Entities/Organisations/Flamewardens.md
-orgs_02	brotherhood of serendipitous meetings	Brotherhood Of Serendipitous Meetings	org	2	Entities/Organisations/Brotherhood_Of_Serendipitous_Meetings.md
+orgs_02	brotherhood of serendipitous meetings	Brotherhood Of Serendipitous Meetings	org	2	Entities/Organisations/Brothers_of_Serendipitous_Meetings.md
 orgs_02	sisters of chell	Sisters of Chell	org	3	Entities/Organisations/Sisters_of_Chell.md
-orgs_02	reiss' army	Reiss' army	org	2	Entities/Organisations/Reiss_army.md
+orgs_02	reiss' army	Reiss' army	org	2	Entities/Organisations/Reiss_s_army.md
 orgs_02	levil team	Pithfire Hounds	org	3	Entities/Organisations/Pithfire_Hounds.md
 orgs_02	house veltras	House Veltras	org	2	Entities/Organisations/House_Veltras.md
 orgs_02	bushrangers	Bushrangers	org	8	Entities/Organisations/Bushrangers.md
@@ -163,7 +163,7 @@ orgs_03	wistram team	Wistram team	org	7	Entities/Organisations/Wistram_team.md
 orgs_03	reim army	Reim's army at Jecrass border	org	3	Entities/Organisations/Reim_s_army_at_Jecrass_border.md
 orgs_03	gentlemen callers	Gentlemen Callers	org	4	Entities/Organisations/Gentlemen_Callers.md
 orgs_03	jecrass army	Jecrass army	org	2	Entities/Organisations/Jecrass_army.md
-orgs_03	players	Players	org	2	Entities/Organisations/Players.md
+orgs_03	players	Players	org	2	Entities/Organisations/Players_of_Celum.md
 orgs_03	bodies of fellden	Bodies of Fellden	org	2	Entities/Organisations/Bodies_of_Fellden.md
 misc_01	aberrations	Aberrations	other	0	Entities/Concepts/Aberrations.md
 misc_01	antinium wars	Antinium Wars	event	0	Entities/Events/Antinium_Wars.md
@@ -178,14 +178,14 @@ misc_01	depth captain	Depth Captain	title	0	Entities/Titles/Depth_Captain.md
 misc_01	desk sergeant	Desk Sergeant	title	0	Entities/Titles/Desk_Sergeant.md
 misc_01	dragonspeaker	Dragonspeaker	title	0	Entities/Titles/Dragonspeaker.md
 misc_01	firebreath whiskey	Firebreath Whiskey	item	0	Entities/Items/Firebreath_Whiskey.md
-misc_01	gargoyle	Gargoyle	other	0	Entities/Creatures/Gargoyle.md
+misc_01	gargoyle	Gargoyle	other	0	07_Creatures_and_Monsters.md
 misc_01	god	God	other	0	Entities/Other/God.md
-misc_01	gorgon	Gorgon	other	0	Entities/Species/Gorgon.md
+misc_01	gorgon	Gorgon	other	0	06_Species_Other.md
 misc_01	hamlet	Hamlet	other	0	Entities/Works/Hamlet.md
 misc_01	hemp	Hemp	other	0	Entities/Concepts/Hemp.md
 misc_01	knight-commander	Knight-Commander	title	0	Entities/Titles/Knight_Commander.md
 misc_01	macbeth	Macbeth	other	0	Entities/Works/Macbeth.md
-misc_01	manticore	Manticore	other	0	Entities/Creatures/Manticore.md
+misc_01	manticore	Manticore	other	0	07_Creatures_and_Monsters.md
 misc_01	named-rank adventurers	Named-rank adventurers	concept	0	Entities/Concepts/Named_rank_adventurers.md
 misc_01	potion of youth	Potion of Youth	item	0	Entities/Items/Potion_of_Youth.md
 misc_01	prime minister	Prime Minister	other	0	Entities/Titles/Prime_Minister.md
@@ -196,21 +196,21 @@ misc_01	sharphorns	Sharphorns	concept	0	Entities/Concepts/Sharphorns.md
 misc_01	siren	Siren	title	0	Entities/Titles/Siren.md
 misc_01	true antinium	True Antinium	concept	0	Entities/Concepts/True_Antinium.md
 misc_01	yellats	Yellats	item	0	Entities/Items/Yellats.md
-misc_01	rock crabs (hollowstone deceivers)	Rock-crab	other	4	Entities/Creatures/Rock_crab.md
+misc_01	rock crabs (hollowstone deceivers)	Rock-crab	other	4	07_Creatures_and_Monsters.md
 misc_01	gecko of liscor	Relc	other	138	Entities/Characters/Relc.md
 misc_02	healing potion	Healing potions	item	11	Entities/Items/Healing_potions.md
 misc_02	amentus fruit	Amentus fruit (the blue fruit)	item	2	Entities/Items/Amentus_fruit_the_blue_fruit.md
 misc_02	law of liscor	Law of Liscor	concept	2	Entities/Concepts/Law_of_Liscor.md
-misc_02	liscor guards	Liscor guards	other	2	Entities/Organisations/Liscor_guards.md
+misc_02	liscor guards	Liscor guards	other	2	Entities/Organisations/Liscor_Watch.md
 misc_02	goblin child	Goblin child	other	3	Entities/Organisations/Goblin_child.md
 misc_02	chess	Chess	concept	2	Entities/Concepts/Chess.md
 misc_02	messenger seals	Messenger Seals	item	2	Entities/Items/Messenger_Seals.md
 misc_02	runners	Runners	class	6	Entities/Classes/Runners.md
-misc_02	king	The King	other	4	Entities/Characters/The_King.md
+misc_02	king	The King	other	4	Entities/Characters/Flos.md
 misc_02	queen of the free antinium	Free Queen	other	56	Entities/Characters/Free_Queen.md
 misc_02	minotaur	Calruz	other	103	Entities/Characters/Calruz.md
 misc_02	preservation runes	Preservation runes	item	2	Entities/Items/Preservation_runes.md
-misc_02	aberration	Aberration	concept	2	Entities/Concepts/Aberration.md
+misc_02	aberration	Aberration	concept	2	Entities/Concepts/Aberrations.md
 misc_02	cleric	[Cleric]	class	2	Entities/Classes/Cleric.md
 misc_02	magic tiers	Tier Magic	concept	2	Entities/Concepts/Tier_Magic.md
 misc_02	message spell	Message spell	spell	3	Entities/Spells/Message_spell.md
@@ -226,17 +226,17 @@ misc_03	aaron vanwell	BlackMage	other	18	Entities/Characters/BlackMage.md
 misc_03	chat	Chat	other	9	Entities/Concepts/Chat.md
 misc_03	courier	Couriers	other	4	Entities/Concepts/Couriers.md
 misc_03	hamburger	Hamburgers	item	2	Entities/Items/Hamburgers.md
-misc_03	hobgoblin	Hobgoblin	other	2	Entities/Creatures/Hobgoblin.md
-misc_03	antinium listeners	Listeners	other	3	Entities/Creatures/Listeners.md
+misc_03	hobgoblin	Hobgoblin	other	2	05_Species_Core.md
+misc_03	antinium listeners	Listeners	other	3	05_Species_Core.md
 misc_03	chessboard	Chessboard	item	3	Entities/Items/Chessboard.md
 misc_03	faerie flowers	Faerie flowers	item	5	Entities/Items/Faerie_flowers.md
-misc_03	selphid	Selphid	other	5	Entities/Creatures/Selphid.md
+misc_03	selphid	Selphid	other	5	06_Species_Other.md
 misc_03	americans	Americans	other	7	Entities/Organisations/Americans.md
-misc_03	demon soldier	Demon soldier	other	2	Entities/Creatures/Demon_soldier.md
+misc_03	demon soldier	Demon soldier	other	2	06_Species_Other.md
 misc_03	garen red fang	Garen Red Fang	other	7	Entities/Characters/Garen_Red_Fang.md
 misc_03	kerash	Kerash	other	2	Entities/Characters/Kerash.md
 misc_03	magnolia reinhart carriage	Lady Magnolia's carriage	other	2	Entities/Items/Lady_Magnolia_s_carriage.md
-misc_03	goblin lord	Goblin Lord	other	36	Entities/Characters/Goblin_Lord.md
+misc_03	goblin lord	Goblin Lord	other	36	Entities/Characters/Reiss.md
 misc_03	goblin shaman	Goblin [Shaman]	title	2	Entities/Classes/Goblin_Shaman.md
 misc_03	goblin king	Velan the Kind	title	22	Entities/Characters/Velan_the_Kind.md
 misc_03	hobgoblin spirit speaking through numbtongue	Pyrite	other	68	Entities/Characters/Pyrite.md
@@ -249,10 +249,10 @@ misc_03	small queen	Xrn	other	49	Entities/Characters/Xrn.md
 misc_03	magic door	Magic door	other	11	Entities/Items/Magic_door.md
 misc_03	council	Council	other	7	Entities/Organisations/Council.md
 misc_04	leader of germina	Quarass	title	16	Entities/Titles/Quarass.md
-misc_04	door	Door	item	10	Entities/Items/Door.md
+misc_04	door	Door	item	10	Entities/Items/Magic_door.md
 misc_04	barracks mural	Barracks wall	item	2	Entities/Items/Barracks_wall.md
 misc_04	evercut arrow	Evercut Arrow	item	2	Entities/Items/Evercut_Arrow.md
-misc_04	mossbear	Mossbear	other	3	Entities/Creatures/Mossbear.md
+misc_04	mossbear	Mossbear	other	3	07_Creatures_and_Monsters.md
 misc_04	commander foliana / three-color stalker	Foliana	other	31	Entities/Characters/Foliana.md
 misc_04	yellow splatters	Yellow Splatters	other	28	Entities/Characters/Yellow_Splatters.md
 misc_04	fearless	Fearless	class	2	Entities/Classes/Fearless.md
@@ -263,24 +263,24 @@ misc_04	general sserys	General Sserys	other	2	Entities/Characters/General_Sserys
 misc_04	rags lieutenants	Rags's lieutenants	other	2	Entities/Organisations/Rags_s_lieutenants.md
 misc_04	wall lords	Wall Lord of the Wall	title	3	Entities/Titles/Wall_Lord_of_the_Wall.md
 misc_04	heartflame breastplate	Heartflame Breastplate	item	5	Entities/Items/Heartflame_Breastplate.md
-misc_04	goblin lord lieutenants	Goblin Lord's lieutenants	other	2	Entities/Organisations/Goblin_Lord_s_lieutenants.md
+misc_04	goblin lord lieutenants	Goblin Lord's lieutenants	other	2	Entities/Organisations/Reiss_s_lieutenants.md
 misc_04	sacrifice of roses	Sacrifice of Roses	event	2	Entities/Events/Sacrifice_of_Roses.md
 misc_04	runner guild of celum	Runner's Guild Celum	other	2	Entities/Organisations/Runner_s_Guild_Celum.md
 misc_04	wesle salkis	Wesle Salkis	other	3	Entities/Characters/Wesle_Salkis.md
 misc_04	clan tannousin	Clan Tannousin	other	2	Entities/Organisations/Clan_Tannousin.md
 misc_04	zel will	Zel's will	item	3	Entities/Items/Zel_s_will.md
-misc_04	pallass door	Pallass door	item	5	Entities/Items/Pallass_door.md
+misc_04	pallass door	Pallass door	item	5	Entities/Items/Magic_door.md
 misc_04	lord erill	Lord Erill	other	3	Entities/Characters/Lord_Erill.md
 misc_04	reiss lieutenants	Reiss's lieutenants	other	2	Entities/Organisations/Reiss_s_lieutenants.md
 misc_04	bag of holding	Bag of holding	item	2	Entities/Items/Bag_of_holding.md
-misc_04	hobs	Hobs	other	4	Entities/Species/Hobs.md
-misc_04	awakened raskghar	Awakened Raskghar	other	3	Entities/Species/Awakened_Raskghar.md
-misc_04	xrn, the small queen	Xrn (the Small Queen)	other	2	Entities/Characters/Xrn_the_Small_Queen.md
+misc_04	hobs	Hobs	other	4	Entities/Organisations/Redfang_Warriors.md
+misc_04	awakened raskghar	Awakened Raskghar	other	3	05_Species_Core.md
+misc_04	xrn, the small queen	Xrn (the Small Queen)	other	2	Entities/Characters/Xrn.md
 misc_04	nali-sticks	Nali-stick	other	2	Entities/Items/Nali_stick.md
 misc_04	yellow rivers	Yellow Rivers	concept	3	Entities/Concepts/Yellow_Rivers.md
-misc_04	yellow rivers disease	Yellow Rivers disease	other	3	Entities/Concepts/Yellow_Rivers_disease.md
+misc_04	yellow rivers disease	Yellow Rivers disease	other	3	Entities/Concepts/Yellow_Rivers.md
 misc_04	daquin game	Hide-and-seek game	event	2	Entities/Events/Hide_and_seek_game.md
-misc_04	perorn sadiluc (fleethoof)	Perorn Sadiluc (Fleethoof)	other	4	Entities/Characters/Perorn_Sadiluc_Fleethoof.md
+misc_04	perorn sadiluc (fleethoof)	Perorn Sadiluc (Fleethoof)	other	4	Entities/Characters/Perorn_Sadiluc.md
 misc_04	shailt of tergim	Shailt of Tergim	other	2	Entities/Characters/Shailt_of_Tergim.md
 misc_04	perorn sadiluc	Perorn Sadiluc	other	2	Entities/Characters/Perorn_Sadiluc.md
 misc_04	stitchworks	Stitchworks	other	2	Entities/Places/Stitchworks.md
@@ -545,7 +545,7 @@ chars_31	errif jealwind	Errif Jealwind	person	5	Entities/Characters/Errif_Jealwi
 chars_31	venim	Venim	person	11	Entities/Characters/Venim.md
 chars_31	emme	Emme	person	6	Entities/Characters/Emme.md
 chars_31	rabbiteater	Rabbiteater	person	30	Entities/Characters/Rabbiteater.md
-chars_31	archmage feor	Archmage Feor	person	5	Entities/Characters/Archmage_Feor.md
+chars_31	archmage feor	Archmage Feor	person	5	Entities/Characters/Feor.md
 chars_31	noass	Noass	person	7	Entities/Characters/Noass.md
 chars_31	sir relz hauscale	Sir Relz Hauscale	person	5	Entities/Characters/Sir_Relz_Hauscale.md
 chars_31	nawalishifra tannousin	Nawal	person	13	Entities/Characters/Nawal.md

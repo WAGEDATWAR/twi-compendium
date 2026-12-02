@@ -1,6 +1,10 @@
 # Flooded Waters tribe
-> Type: org | Also called: Rags's tribe; Flooded Waters Tribe | First appears: Book 2, Ch2.00G
-> See also: Rags's tribe, Red Fang Tribe, Goblin army
+> Type: org | Also called: Rags's tribe; Rags's Goblins | First appears: Book 2, Ch2.00G
+> See also: Rags, Redfang Tribe, Rags's lieutenants, Goblin army
+## Overview
+- When Erin told Rags and her tribe they were going to help, Rags's posse backed away from her and the area emptied as the Goblins ran away. (Book 2, Ch2.03 L265-268)
+- Rags's tribe has a group of Goblins with classes [Tinkerer], [Builder], [Hammerer], [Armorer] and [Scavenger], over two thirds of them without weapons, who are unique to her tribe. (Book 8, Ch5.31G L171-172)
+- Every Goblin tribe has someone who repairs armour or makes crude spears, but Rags's tribe has learned to make crossbows and built crude armour thanks to her [Scavenger Armor] Skill. (Book 8, Ch5.31G L172)
 ## Early days
 - Before a Rock Crab hunt, Rags had about sixty Goblins in her tribe, and afterward she had closer to forty, possibly forty-five, since Goblins came and died quickly. (Book 2, Ch2.00G L5,L26)
 - The Flooded Waters tribe's single Hob had been its Chief until Erin killed him. (Book 2, Ch2.00G L146)
