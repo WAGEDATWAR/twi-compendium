@@ -37,6 +37,14 @@
 - Garia says [Enhanced Strength] only comes to warrior classes around Level 30, so getting it so early means she is a lot stronger than normal. (Book 1, Ch1.10R L237-239)
 - Selys says Peslas, a Liscor [Innkeeper] above Level 30, runs one of the best inns in the city but, being old and relaxed, levels about once every couple of years. (Book 2, Ch2.34 L533-536)
 
+## The highest levels and the question of a cap
+- Ilvriss can think of no one in the world above Level 80 and puts the Blighted King, the King of Destruction, the Archmages of Wistram and Niers Astoragon between Level 60 and Level 70. (Book 10, Ch6.11 L457)
+- {belief} Ilvriss thinks individuals who can shake the world reach Level 60, and that past Level 70 is where stories of monsters and legends are born, such as Redcal and Archmage Zelkyr. (Book 10, Ch6.11 L458-460)
+- {belief} Captain Veel says the Necromancer has to be over Level 60, and Osthia says Reiss thought he was over Level 70 at least, maybe over Level 80. (Book 10, Ch6.11 L454-455)
+- {belief} Lord Hayvon says that in the Creler Wars people levelled like they breathed, Gold-rank adventurers were commonplace, and there were documented cases of individuals passing Level 80, one of them the first Blighted King. (Book 14, Ch6.68 L18-20)
+- {belief} Elena says the Death of Magic, an [Archmage] of Wistram who joined the Demons, is at least Level 70 and probably Level 80. (Book 19, Ch7.55E L670,L677)
+- Kenjiro hears a girl from the Netherlands argue that one class is best because of maximum levels as in a video game, an idea hotly debated among the Earthers who play games. (Book 5, Ch1.03D L342)
+
 ## Level thresholds and what they mean
 - Grimalkin says [Warriors] tend to gain a powerful Skill with their class around Level 30, in an offensive, defensive or utility direction. (Book 12, Ch6.39 L264)
 - Val agrees with Ryoka's guess that there are rare skills every ten levels and says he got his [Double Step] skill at Level 30. (Book 2, Ch2.17 L163-165)
@@ -83,6 +91,7 @@
 - Flos says some classes have more opportunity and force: a [Survivor] has many Skills but a [Lord] will have more powerful Skills, and a [King] stands above all other classes as one of the few with the strongest Skills. (Book 5, Ch4.03K L264)
 - Lyonette says a [General] can affect whole armies and Skills like demoralising enemy armies, so classes that influence people are among the best. (Book 3, Ch3.23L L43-45)
 - Lyonette says royal, rare and merged classes are better than normal ones and a [Princess] can give someone a unique class. (Book 3, Ch3.23L L53)
+- Thanks to Lyonette, Krshia becomes a [Royal Shopkeeper], perhaps the first Gnoll in history with such a class, with access to Skills no one else in Liscor would have. (Book 9, ChInterlude_Krshia L30-31)
 - Lyonette says a [Lord] has almost the Skills of a [General] but can also empower his estate, and a [Blademaster] has far better Skills than any [Warrior] or normal [Knight]. (Book 3, Ch3.23L L53)
 - Lyonette says an [Emperor] may be better than a [King] because only the emperor's Skills affect the entire empire. (Book 3, Ch3.23L L51)
 - {belief} Laken believes [General], [Steward] and [Paladin] are rare and stronger than normal classes because they are more important. (Book 5, Ch4.23E L402)
@@ -90,8 +99,6 @@
 - Olesm says he has heard of people getting the [Layabout] or [Idler] class, which usually only applies to the aristocracy. (Book 2, Ch2.18 L58)
 - Drassi is a Level 17 [Gossip], a class most people have never heard of, with the Skills [Time to Chat] and [Trusted Voice]. (Book 8, Ch5.41 L39)
 - The Earther narrator says a [Clown] might not exist in this world, but classes are what people make them. (Book 2, Ch1.01C L52)
-- A Level 1 [Hero] class was given to all the summoned Earthers, speeds levelling in other classes, and many later lost it. (Book 2, Ch1.00C L33,L196-199)
-- Tom reports that some of the Earthers think the [Hero] class has only one level, and he reasons that a [Hero] is only a hero if other people think he is. (Book 2, Ch1.00C L202-205)
 - Numbtongue's [Bard] and Headscratcher's [Berserker] are called unique classes for Goblins, and the Hobs cannot think of any Goblin who had [Bard]. (Book 8, Ch5.41 L146-148)
 - Viceria says some classes shape the way people look: [Mages] tend to be thin and look younger, while [Farmers] tend to grow larger, and Garia's first class was [Farmer]. (Book 5, Ch4.17 L103-106)
 
@@ -145,6 +152,24 @@
 - Klbkch says each time the Queen resurrects him, he loses ten levels from his classes, an occurrence found only among the Antinium. (Book 2, Ch2.34 L417-419)
 - Klbkch is currently Level 21 [Swordslayer], Level 18 [Commander], Level 11 [Diplomat] and Level 14 [Assassin], but at his peak he was Level 44 [Swordslayer] and Level 26 [Assassin]. (Book 2, Ch2.34 L423)
 - Klbkch says the Rite of Anastases is a process the Queen of the Antinium may undertake to let the dead be reborn into a new body, that only a Prognugator would be considered worthy of the effort, that he lost ten levels in every class, and that his Queen laboured nearly three weeks without rest. (Book 1, Ch1.45 L56-63)
+- Gazi tells Trey that a needless class can be removed, though not easily, and only by a [King] or other [Ruler]. (Book 5, Ch4.06KM L179)
+- Gazi says Flos removed her [Slave] class, Orthenon's [Traitor] class and Takhatres's [Cursed Outcast] class when they pledged themselves to him. (Book 5, Ch4.06KM L182)
+- Lord Hayvon gained the [Historian] class in his youth and was beaten for it by his father; he says His Majesty removed it, so he no longer levels in it. (Book 14, Ch6.68 L10-12)
+- {belief} Zevara thinks that if she put an honourable person to death she would lose her class. (Book 12, ChInterlude_Two_Rats L380)
+- Keith, one of the Earthers summoned to Rhir, lost the [Hero] class because he had not wanted to kill. (Book 18, Ch7.34C L317)
+
+## Class changes in the later books (Books 12-19)
+- {state} Numbtongue's [Bard] becomes [Goblin Soulbard] at Level 30, with "[Memory – Pyrite, Flooded Waters Tribe obtained!]" and the Skills [A Minute, Reborn] and [Ballad of Bravery]. (Book 12, ChInterlude_Numbtongue_Pt.2 L1149-1153)
+- {state} Jasi reaches [Actress] Level 25 and the class becomes [Lead Actress], with the Skills [Perfect Imitation] and [Refinement by Accolade]. (Book 14, Ch6.63P L828-831; Book 19, Ch7.50 L641-644)
+- By Book 19 Jasi's class is [Famed Lead Actress], which the narration calls a predictable upgrade. (Book 19, Ch7.50 L641-642)
+- {state} Yvlon's [Wounded Warrior] reaches Level 32 and becomes [Silversteel Armsmistress], with a Skill Change to [Crescent Cut] and the Skill [Armform (Duelist)], and her arms turn to silver and steel. (Book 14, Ch6.66H L724-736)
+- {state} Rabbiteater reaches [Champion] Level 28 and obtains the [Knight] class, reaching [Knight] Level 2 with [Reinforced Armor (Steel)] and [Basic Riding]. (Book 14, ChInterlude_Talia L1140-1145)
+- {state} King Raelt's [Duelist] Level 35 changes his Skill [Quick Step] into [Flash Step]. (Book 16, Ch7.13K L1031-1032)
+- {state} Erin reaches [Magical Innkeeper] Level 44 and obtains [Inn: Compartments of Holding]. (Book 18, Ch7.31 L1705-1706)
+- {state} Drassi's [Gossip] class becomes [Honest Reporter] while she sleeps at the bar. (Book 18, Ch7.32D L1314-1318)
+- {state} Cirille's [Foreign Commander] reaches Level 33 and becomes [Combined-Arms Commander], with [Copy Weapon Art] and [Synergy: Gnoll-Drake Command]. (Book 18, Ch7.35C L585-588)
+- Cirille reports to Bastion-General Zavarial that she consolidated her classes and gained two new Skills 'of a kind', one of them a synergy. (Book 18, Ch7.35C L600-604)
+- {state} Numbtongue obtains the [Gambler] class at Level 4 with [Sense Trickery] and [Weak Lucky Draw], reaches [Goblin Soulbard] Level 34 and gains "[Memory – Shorthilt, Redfang Tribe obtained!]". (Book 19, Ch7.43G L1043-1048)
 
 ## Skills: how they are gained and what they do
 - Val describes skills as a safe gamble: each level gives some good and some less useful skills, but which ones you may get can be predicted from the class, like a pool of options. (Book 2, Ch2.17 L160-163)
@@ -156,6 +181,8 @@
 - Selys says no one in Liscor has [Expert Cooking], that you would have to be a really high-level [Chef] to have it, and that it might appear at Level 40, or maybe Level 30 if you got lucky. (Book 2, Ch2.34 L99-103)
 - Erin gains [Advanced Cooking] and [Advanced Crafting] on reaching Level 21 as an [Innkeeper], while [Basic Cooking] came at Level 1. (Book 2, Ch2.16 L460-463; Book 1, Ch1.01 L89)
 - Erin complains that finding a [Cook] with [Advanced Cooking] is hard because people with that Skill are rare. (Book 5, Ch4.11 L404)
+- A new Skill can replace an old one: Krshia's [Imperial Appraiser] replaced her [Quality Scent]. (Book 9, ChInterlude_Krshia L31)
+- By Book 19 Jasi can produce ten gold coins' worth of make-up for free with every performance. (Book 19, Ch7.50 L643)
 - Ryoka concludes that skills can be rated by rarity, which generally corresponds to level. (Book 2, Ch2.34 L101)
 - Klbkch tells Pisces that [Detect Guilt] is a basic skill all guardsmen learn at Level 15. (Book 1, Ch1.10 L196)
 - Skill usage can be limited: Olesm says he can use one Skill only once a day at his level and that his other skills are mostly defensive or informational. (Book 1, Ch1.01H L227)
@@ -193,6 +220,9 @@
 - A monster-making change uses its own format: "[Rank 1 Horror – Corpse Eater.]" with Conditions "Terrible Hunger" and "Outcast Humanity", and [Aspect] lines like "Body of the Eater". (Book 3, Ch3.17T L206-210)
 - When the Florist became a Horror, her [Florist] level dropped from 19 to 16 and she lost [Aroma of Spring] and [Winter Growth]; at Rank 2 she dropped to 12 and lost [Quick Growth] and gained [Gaping Bite]. (Book 3, Ch3.17T L211-213; Book 3, Ch3.17T L225-229)
 - Skills lost or restored are announced the same way, as with Lyonette's [Detect Poison] and [Royal Tax]. (Book 8, Ch5.24L L494-495; Book 8, Ch5.26L L577-578)
+- A Skill that changes into another is announced as "[Skill Change – Quick Step → Flash Step!]". (Book 16, Ch7.13K L1032)
+- A synergy is announced as "[Synergy: Gnoll-Drake Command obtained!]", and Cirille says it is a new Skill that is not quite a Skill. (Book 18, Ch7.35C L588,L597)
+- A [Goblin Soulbard] receives memory lines naming a dead Goblin and tribe, such as "[Memory – Pyrite, Flooded Waters Tribe obtained!]". (Book 12, ChInterlude_Numbtongue_Pt.2 L1151)
 
 ## How experience is gained
 - Ceria says mages level from casting spells, but study also gives a lot of experience, so throwing fireballs alone does not level fast. (Book 1, Ch1.11R L112)
@@ -214,6 +244,7 @@
 - Val says that he meets people who choose not to level now and then, and that they overcome the problem with magic. (Book 2, Ch2.17 L167-170)
 - Ryoka tells Selys and Klbkch that one can refuse to level up or take a class, and Selys says she never understood why that was possible. (Book 2, Ch2.34 L579-581)
 - Ryoka suspects that choice exists precisely because of the level-cap problem. (Book 2, Ch2.34 L583)
+- Erin refuses a [Bannerlady] class that would have consolidated her [Warrior] class away, saying 'Nope' as the message breaks off, while accepting her [Innkeeper] levels. (Book 18, Ch7.31 L1707-1710)
 
 ## Adventurer ranks and levels
 - Ryoka learns that a Bronze-rank adventuring team is not much better than rookies, while a Silver-rank team is more than a match for a small city's standing militia. (Book 1, Ch1.11R L32)
@@ -269,6 +300,36 @@
 - Anand tells Belgrade that understanding war beyond games is key to being a [Strategist] and not simply a [Tactician], and says Belgrade will reach the class first. (Book 6, Ch4.42L L231)
 - Yvlon is a [Warrior] who in her own eyes does not deserve the [Knight] class, though her armament is a [Knight]'s. (Book 2, Ch2.00H L45)
 - Saliss says the owner of the Noble's Fancy in Pallass is over Level 30 and an inn near First Landing is run by a Level 50 plus [Innkeeper]. (Book 15, Ch7.02 L560)
+
+## The [Hero] class
+- A Level 1 [Hero] class was given to all the summoned Earthers, speeds levelling in other classes, and many later lost it. (Book 2, Ch1.00C L33,L196-199)
+- Tom reports that some of the Earthers think the [Hero] class has only one level, and he reasons that a [Hero] is only a hero if other people think he is. (Book 2, Ch1.00C L202-205)
+- Tom says that on the day he slaughtered a group of Demon soldiers he received [Lesser Insanity], [Horrific Laughter], [Devil's Luck], [Greater Pain Tolerance] and [Weapon Proficiency: Knives], and that he has levelled four more times since. (Book 6, Ch1.02C L118-120)
+- Tom says [Weapon Proficiency: Knives] was the first and only Skill he got from his [Hero] class. (Book 6, Ch1.03C L497)
+- {state} Tom levels up as a [Clown] and a [Hero] at once, in a courtyard where the Blighted King watches him. (Book 6, Ch1.05C L510-512)
+- Ryoka learns from the books in Magnolia's library that a [Hero] class exists and is rare, but none of the historians knows how it is obtained. (Book 4, Ch3.35 L82)
+- {belief} Ryoka counts a [Peasant] becoming a [Hero] among the ways small rebellions turn into full revolts. (Book 4, Ch3.35 L81)
+- Thousands of Cave Goblins believe Rabbiteater is a hero, but he cannot become a [Hero] because he is missing one thing, and gets the closest thing: his [Warrior] becomes [Champion] at Level 20 with [Champion's Gear], [Grand Slash] and [Valor of Champions]. (Book 9, Ch5.49 L826-831)
+- Edward and Richard keep the [Hero] class among the Earthers summoned to Rhir and chose to fight the Demons. (Book 18, Ch7.34C L317)
+- Tom and Richard have both levelled in the [Hero] class, Richard only to Level 4. (Book 18, Ch7.34C L607)
+- On Rhir, Tom is both a [Clown] and a [Hero], and more than the others an icon to its people. (Book 17, Ch7.26 L2-4)
+
+## Classes from circumstance
+- Calruz, held in Liscor's cells, has a [Prisoner] class whose first Skill was [Peaceful Rest], which helps with the stone floor, followed by [Efficient Metabolism], which makes him hungry less. (Book 12, ChInterlude_Two_Rats L389-392)
+- Calruz then gained [Recall Guilt], which brought back half his memory of what he had done; he whispers it after Zevara leaves. (Book 12, ChInterlude_Two_Rats L394-396)
+- {state} Joseph obtains the [Kicker] class after running until he cannot move, having brought something from home to this world. (Book 17, Ch7.26 L1551-1553)
+- Lord Hayvon calls a [Historian] class a waste for a [Lord] of Rhir. (Book 14, Ch6.68 L10)
+
+## Titles beside classes
+- A title such as Ryoka's 'Wind Runner' is an honour reserved for famous City Runners and Couriers; hers was given by children, not by the Runners or the cities. (Book 10, Ch6.00 L623)
+- Grimalkin says that when Zelkyr walked the earth, [Archmage] was a class and not a title. (Book 12, Ch6.39 L243)
+- Elia Arcsinger's fame for killing the Goblin King gave her the title Kingslayer, and her [Line-Ender Shot] Skill came from that kill. (Book 6, ChS02_The_Antinium_Wars_Pt.5 L153)
+- Lady Magnolia Reinhart earned the title 'The Deadly Flower Blooming in the North' by forcing the Goblin King's armies back. (Book 6, ChS02_The_Antinium_Wars_Pt.3 L316)
+- Lord Hayvon reports that a Silver-rank team earned the title of Hell's Wardens by slaying an Adult Creler. (Book 14, Ch6.68 L14)
+- Huntress Delezza earned the title of Hell's Warden by fighting the Demons for years. (Book 18, Ch7.35C L796)
+- Perril Chandler, the Necromancer, earned the title of Archmage of Wistram on the day he stood alone on Calanfer's borders, and was called the Undying Shield of Calanfer. (Book 14, Ch6.68 L449-451)
+- Two Grandmasters of the Order of Seasons embody their titles as some of the highest-level [Knights] of their classes. (Book 12, Ch6.42E L544-545)
+- Rags knows that getting the [Chieftain] class does not make her officially a Chieftain, though its Skills and title help. (Book 4, Ch3.31G L21)
 
 ## Misreadings, theories and secrets about the system
 - {belief} Ryoka reasons that Olesm and the others level from chess and Erin does not because there is no [Gamer] class, suggesting the system's designer or the culture had not yet adapted to casual play, and tables the idea as unconfirmed. (Book 2, Ch2.18 L63-65)
