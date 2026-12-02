@@ -4,7 +4,7 @@ Project: **The Wandering Inn Compendium**, a cited, spoiler-cuttable reference f
 
 ## Read first
 1. `00_Project_Structure.md`: purpose, cite format, entity and fact rules.
-2. `TODO_Build_Plan.md`: phases and gates.
+2. `TODO.md`: the current stage and its session-sized tasks; `ROADMAP.md`: phases, milestones and gates.
 3. `DEFERRALS.md`: what is owed; `DECISIONS.md`: what is locked; `SUGGESTIONS.md`: ideas awaiting triage.
 4. `src/Chapter_Notes/README.md`: the block format.
 

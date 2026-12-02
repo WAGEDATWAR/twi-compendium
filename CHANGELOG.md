@@ -33,3 +33,9 @@
 - Full lint, all of Phase 3: 732 files, 23,612 claims, 0 errors, 28 warnings (all false alarms: numbers spelled in words, bracket labels). `ledgers/entry_claims.jsonl` regenerated: foundation 1,903, characters 18,520, organisations 1,337, places 1,032, items 287, titles 134, concepts 133, creatures 73, meta 56, events 55, classes 33, species 25, works 15, spells 9.
 - Writer brief tightened mid-run (one fact per bullet; every bullet names its subject); DEF-044 and DEF-046 log the older files that predate it.
 
+## 2026-12-02
+- Phase 4 planned. `TODO_Build_Plan.md` renamed to `ROADMAP.md` and a new `TODO.md` added (D-015). The open Phase 3 milestones are broken into session-sized tasks (3.6a-3.6i foundations pass 2; 3.7a-3.7n consistency + depth), Phase 4 into 4.1a-4.7 (tooling, notes-cite audit, ledger decision checks, independent claim re-verification, sampled chapter re-read, open-questions ledger, Gate 4 report) with a Gate 4 accuracy threshold (D-016), and Phase 5 into milestones 5.1-5.4.
+- The accuracy re-verification of D-012 part (b) moves to Phase 4.4 so it runs after the 3.7 edits (D-014, provisional).
+- Every open or scheduled deferral now names a task or milestone as owner. DEF-010 dropped (block length did not hurt Phase 2 extraction; notes are a lead list under D-013). DEF-050 added for the chapter sweeps of books outside 3.7k (claims per 10,000 words measured per book: Books 9-17 thinnest at about 28-35).
+- Suggestions triaged: S-03, S-07, S-08, S-09 accepted into tasks; S-10 (structured per-entity export for profiles and game systems) and S-11 (per-claim verification status) proposed.
+- Measured for sizing: 419 pronoun-led and 176 over-45-word bullets; 622 open questions; 198 FAR verifier warnings. Lint unchanged: 732 files, 23,612 claims, 0 errors, 28 warnings.
