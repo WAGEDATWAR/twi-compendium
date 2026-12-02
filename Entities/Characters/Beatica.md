@@ -2,7 +2,7 @@
 > Type: person | Also called: Councilwoman Beatica | First appears: Ch6.36E
 > See also: Elmmet, Rie, Prost, Rodivek
 ## Overview
-- Beatica is a [Councilwoman] from Lancrel in her early forties, well dressed, and wearing one large, expensive ring. (Book 12, Ch6.36E L261)
+- Beatica is a [Councilwoman] from Lancrel in her early forties, well dressed, and wearing one large, expensive ring. (Book 12, Ch6.36E L249,L261)
 - Beatica was a [Councilwoman] for over two decades and did not give up her class when she left her city. (Book 12, Ch6.36E L249,L267)
 - Beatica has a charismatic presence like a torch, which makes the room turn to listen to her. (Book 12, Ch6.36E L263)
 - Beatica uses a Skill that silences Rie mid-sentence, and Rie asks her not to use Skills on her. (Book 12, Ch6.36E L268-269)

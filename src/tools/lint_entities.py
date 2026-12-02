@@ -4,6 +4,10 @@ Every bullet ("- ...") in an entry file is a claim and must end with a cite grou
     (Book N, Ch<id> Lnn[-mm][,Lnn...][; Book M, Ch<id> Lnn])
 Errors (exit 1): bullet without cite, unknown chapter, line outside the file, bad {kind} tag.
 Warnings: number, "quoted phrase" or [Bracket Term] in the claim not found within +-WIN lines of its cites.
+  A number also counts as found when the text spells it out ("five hundred and thirty six", "eight point two",
+  "one hundred and fifty-eighth"); a bracket term also counts as found against a bracketed term in the window that
+  is its singular/plural ([Witches]/[Witch], [Councilwoman]/[Councilwomen]), an inflection ([Flash Step]/[Flashstepped]),
+  a cut-off cast ("[Pinpoint Sh—]"), or a one-letter typo of a term of 8+ letters ([Arctic]/[Artic Cryomancer]). See D-014.
 The claim seq (spoiler cut) is the highest seq among its cites.
 
 Run: python -I src/tools/lint_entities.py [--emit] [--quiet] [files...]
@@ -34,20 +38,173 @@ def squash(s):
     return re.sub(r"[^a-z0-9]+", " ", norm(s)).strip()
 
 
+# ---- numbers spelled in words (D-014) ----
+UNITS = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split()
+TENS = "_ _ twenty thirty forty fifty sixty seventy eighty ninety".split()
+SCALES = [(10 ** 9, "billion"), (10 ** 6, "million"), (1000, "thousand")]
+NUMWORDS = set(UNITS) | set(TENS[2:]) | {"hundred", "thousand", "million", "billion", "point", "a"}
+ORD = {"one": "first", "two": "second", "three": "third", "five": "fifth", "eight": "eighth", "nine": "ninth", "twelve": "twelfth"}
+
+
+def _below_1000(n):
+    out = []
+    if n >= 100:
+        out += [UNITS[n // 100], "hundred"]
+        n %= 100
+        if n:
+            out.append("and")
+    if n >= 20:
+        out.append(TENS[n // 10])
+        if n % 10:
+            out.append(UNITS[n % 10])
+    elif n or not out:
+        out.append(UNITS[n])
+    return out
+
+
+def spell(n):
+    """Word forms of a non-negative int: 'five hundred and thirty six', plus 'twelve hundred' style for 1100-9999."""
+    forms = []
+    words, rest = [], n
+    for v, name in SCALES:
+        if rest >= v:
+            words += _below_1000(rest // v) + [name]
+            rest %= v
+            if rest and rest < 100:
+                words.append("and")
+    if rest or not words:
+        words += _below_1000(rest)
+    forms.append(words)
+    if 1100 <= n < 10000 and n % 1000 >= 100 and (n // 100) % 10:
+        forms.append(_below_1000(n // 100) + ["hundred"] + (["and"] + _below_1000(n % 100) if n % 100 else []))
+    return forms
+
+
+def _ordinal(w):
+    if w in ORD:
+        return ORD[w]
+    return w[:-1] + "ieth" if w.endswith("y") else w + "th"
+
+
+def word_tokens(text):
+    """Lower-case word tokens; an em/en dash is kept as a '|' break so a restart ('Twenty—two hundred') is not read as one number."""
+    text = text.replace("\u2014", " | ").replace("\u2013", " | ")
+    return re.findall(r"[a-z0-9]+|\|", norm(text))
+
+
+def number_spelled(num, toks):
+    """True if the number string num ('536', '8.2', '20651') is spelled out in toks as a whole number (not part of a larger one)."""
+    whole, _, frac = num.partition(".")
+    if not whole.isdigit() or (frac and not frac.isdigit()):
+        return False
+    tails = [[UNITS[int(d)] for d in frac]] if frac else [[]]
+    for form in spell(int(whole)):
+        seq = [w for w in form if w != "and"]
+        if frac:
+            seq = seq + ["point"] + tails[0]
+        alts = [seq]
+        if seq[0] == "one" and len(seq) > 1 and seq[1] in ("hundred", "thousand", "million"):
+            alts.append(["a"] + seq[1:])
+        for a in alts:
+            for i in range(len(toks)):
+                j, k = i, 0
+                while k < len(a) and j < len(toks):
+                    t = toks[j]
+                    if t == "and" and k:  # 'and' is optional inside a number
+                        j += 1
+                        continue
+                    last = k == len(a) - 1 and not frac
+                    if t == a[k] or (last and t == _ordinal(a[k])):
+                        j, k = j + 1, k + 1
+                        continue
+                    break
+                if k < len(a):
+                    continue
+                prev = toks[i - 1] if i else ""
+                if prev == "and" and i >= 2:
+                    prev = toks[i - 2]
+                if prev in NUMWORDS - {"a"}:
+                    continue  # '20' must not match the tail of 'one hundred and twenty'
+                nxt = toks[j] if j < len(toks) else ""
+                if nxt == "and" and j + 1 < len(toks):
+                    nxt = toks[j + 1]
+                if nxt in NUMWORDS - {"a"} or nxt == "hundredth" or nxt == "thousandth":
+                    continue  # '220' must not match the head of 'two hundred and twenty eight'
+                return True
+    return False
+
+
+# ---- bracket terms (D-014) ----
+BRACKET = re.compile(r"\[([^\]]{2,40})\]")
+
+
+def _compact(s):
+    return re.sub(r"[^a-z0-9]+", "", norm(s))
+
+
+def _stem(c):
+    if c.endswith("men"):
+        return c[:-3] + "man"
+    for suf in ("ies", "es", "s"):
+        if c.endswith(suf) and len(c) - len(suf) >= 3:
+            return c[: -len(suf)] + ("y" if suf == "ies" else "")
+    return c
+
+
+def _one_edit(a, b):
+    if abs(len(a) - len(b)) > 1:
+        return False
+    if len(a) > len(b):
+        a, b = b, a
+    i = 0
+    while i < len(a) and a[i] == b[i]:
+        i += 1
+    return a[i + (len(a) == len(b)):] == b[i + 1:]
+
+
+def bracket_found(term, window_raw, sb):
+    """True if [term] from a claim is supported by the window (raw text) / its squashed form sb."""
+    b2 = squash(term)
+    if b2 in sb or (b2.endswith("s") and b2[:-1] in sb):
+        return True
+    c = _compact(term)
+    if len(c) < 3:
+        return False
+    for raw in BRACKET.findall(window_raw):
+        w = _compact(raw)
+        if not w:
+            continue
+        if w == c or _stem(w) == _stem(c) or _stem(w) == c or w == _stem(c):
+            return True  # singular / plural
+        rest = w[len(c):] if w.startswith(c) else ""
+        if rest[:1] == c[-1:]:
+            rest = rest[1:]  # doubled consonant: step -> stepped
+        if rest and re.fullmatch(r"s|es|d|ed|ing|er|ers", rest):
+            return True  # inflected cast: [Flash Step] / [Flashstepped]
+        if re.search(r"[\u2014\u2013-]\s*$", raw) and len(w) >= 4 and c.startswith(w):
+            return True  # cut-off cast: [Pinpoint Sh—]
+        if len(c) >= 8 and _one_edit(w, c):
+            return True  # one-letter typo in the text: [Artic Cryomancer]
+    return False
+
+
 _cache = {}
 
 
 def lines(e):
     if e["seq"] not in _cache:
         p = os.path.join(SRC, "Source_Text", e["file"].replace("\\", "/"))
-        _cache[e["seq"]] = open(p, encoding="utf-8").read().split("\n")[:-1]
+        with open(p, encoding="utf-8") as fh:
+            _cache[e["seq"]] = fh.read().split("\n")[:-1]
     return _cache[e["seq"]]
 
 
 def lint(path, errs, warns, claims):
     rel = os.path.relpath(path, ROOT)
     head, fence = "", False
-    for ln, raw in enumerate(open(path, encoding="utf-8-sig").read().split("\n"), 1):
+    with open(path, encoding="utf-8-sig") as fh:
+        src = fh.read()
+    for ln, raw in enumerate(src.split("\n"), 1):
         if raw.startswith("```"):
             fence = not fence
             continue
@@ -98,16 +255,21 @@ def lint(path, errs, warns, claims):
         nb, sb = norm(blob).replace(",", ""), squash(blob)
         miss = []
         nbody = re.sub(r"\b\d+(?:st|nd|rd|th)\b", " ", re.sub(r"\bBook \d+\b", " ", body))  # "Book 7" labels and ordinals ("5th Wall") are not claims about numbers
-        for n in re.findall(r"\d[\d,]*", nbody):
+        toks = None
+        for n in re.findall(r"\d[\d,]*(?:\.\d+)?", nbody):
             n = n.replace(",", "").strip()
-            if n and not re.search(r"(?<!\d)%s(?!\d)" % re.escape(n), nb):
+            if not n or re.search(r"(?<!\d)%s(?!\d)" % re.escape(n), nb):
+                continue
+            if "." in n and all(re.search(r"(?<!\d)%s(?!\d)" % p, nb) for p in n.split(".")):
+                continue  # earlier behaviour: '8.2' found as separate digits
+            toks = toks if toks is not None else word_tokens(blob)
+            if not number_spelled(n, toks):
                 miss.append(n)
         for q in re.findall(r"[“\"]([^”\"]{3,})[”\"]", body):
             if squash(q) not in sb:
                 miss.append('"%s"' % q[:30])
-        for br in re.findall(r"\[([^\]]{2,40})\]", body):
-            b2 = squash(br)
-            if b2 not in sb and not (b2.endswith("s") and b2[:-1] in sb):  # plural of a bracket term
+        for br in BRACKET.findall(body):
+            if not bracket_found(br, blob, sb):
                 miss.append("[%s]" % br)
         if miss:
             warns.append(f"{tag}: {', '.join(e['id'] for e, _ in spans_by_ch)} window lacks {', '.join(miss)} :: {body[:70]}")
@@ -144,4 +306,5 @@ def main():
     sys.exit(1 if errs else 0)
 
 
-main()
+if __name__ == "__main__":
+    main()

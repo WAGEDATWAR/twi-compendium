@@ -2,7 +2,7 @@
 > Type: person | Also called: the Witch Runner; Alevica of the Glokhen Coven | First appears: Ch6.35
 > See also: Ryoka Griffin, Charlay, Mavika, Hedag, Eloise, Califor, Belavierr
 ## Overview
-- Alevica is a City Runner who is also a [Witch], a young woman in her late twenties with light blue hair and bright pale pink irises. (Book 12, Ch6.35 L227-228)
+- Alevica is a City Runner who is also a [Witch], a young woman in her late twenties with light blue hair and bright pale pink irises. (Book 12, Ch6.35 L227-228,L426)
 - Alevica wears robes and a hat like a [Mage]'s, and moves like an athlete. (Book 12, Ch6.35 L228)
 - Ryoka feels a strange tugging in her chest, like the wind refusing to obey her, when Alevica walks in. (Book 12, Ch6.35 L229)
 - Alevica is sent by her mentor Oliyaya of the Glokhen Coven, who is busy cleaning up attacks on [Witches]. (Book 12, Ch6.37E L106)

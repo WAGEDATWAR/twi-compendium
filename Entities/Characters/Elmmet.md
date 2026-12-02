@@ -2,7 +2,7 @@
 > Type: person | Also called: Elmmet Patterson; Master Elmmet | First appears: Ch6.34E
 > See also: Hedag, Beatica, Prost, Beniar, Rie
 ## Overview
-- Elmmet is a Lancrel [Councilman] and one of Lancrel's big leaders, with white hair, who is hardly spry. (Book 12, Ch6.34E L427; Book 12, Ch6.37E L140)
+- Elmmet is a Lancrel [Councilman] and one of Lancrel's big leaders, with white hair, who is hardly spry. (Book 12, Ch6.34E L427; Book 12, Ch6.37E L140,L158)
 - Elmmet is a Level 30 [Thief] who probably has [Master of Faces] as a Skill, in the view of a speaker who reports it to Laken's circle. (Book 12, Ch6.34E L739)
 - Elmmet has a face-changing Skill, so that witnesses saw a young man or a woman rather than him. (Book 12, Ch6.34E L412; Book 12, Ch6.37E L139)
 ## The thefts

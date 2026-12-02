@@ -2,7 +2,7 @@
 > Type: person | Also called: Witch Eloise; Eloise du Havin; the Tea Witch | First appears: Ch6.37E
 > See also: Hedag, Mavika, Califor, Belavierr, Rehanna, Laken
 ## Overview
-- Eloise is an old [Witch] who arrives in Riverfarm describing herself as a travelling trader specialising in teas, flowers and herbs. (Book 12, Ch6.37E L306,L313)
+- Eloise is an old [Witch] who arrives in Riverfarm describing herself as a travelling trader specialising in teas, flowers and herbs. (Book 12, Ch6.37E L306,L313,L623)
 - Eloise carries an heirloom porcelain cup and wears a grey travelling hat, and her teas and biscuits put Rie and others at ease. (Book 12, Ch6.37E L298-299,L303-307)
 - Eloise serves tea at a table with a [Carpenter], a Lancrel [Councilwoman] and a mother from one of the towns. (Book 12, Ch6.37E L299-302)
 - {belief} Eloise tells Miss Safey she has a village of her own and no children or relatives who would care for her. (Book 12, Ch6.37E L322)
